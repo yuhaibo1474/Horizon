@@ -1,100 +1,313 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T18:04:25.901461+00:00",
-  "total_fetched": 74,
-  "item_count": 20,
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T22:03:13.004028+00:00",
+  "total_fetched": 88,
+  "item_count": 25,
   "items": [
     {
-      "id": "rss:vllm.ai_blog_rss.xml:8f8e5493b6b64a5c",
-      "source_type": "rss",
-      "category": "llm-inference",
-      "feed_name": "vLLM Blog",
-      "subreddit": null,
-      "channel": null,
-      "screen_name": null,
-      "author": "Nishant Revur",
-      "url": "https://vllm.ai/blog/2026-11-30-suffix-decoding-mrv2",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "score": 9.0,
-      "tags": [
-        "speculative decoding",
-        "suffix decoding",
-        "vLLM",
-        "GPU kernels",
-        "LLM inference"
-      ],
-      "title": {
-        "zh": "vLLM v0.34.0：GPU 原生后缀解码",
-        "en": "GPU-Native Suffix Decoding in vLLM's Model Runner V2"
-      },
-      "summary": {
-        "zh": "This post explains vLLM's GPU-native suffix decoding implementation, including its architecture, trade-offs, benchmarks, and operational guidance.",
-        "en": "This post explains vLLM's GPU-native suffix decoding implementation, including its architecture, trade-offs, benchmarks, and operational guidance."
-      },
-      "references": []
-    },
-    {
-      "id": "rss:vllm.ai_blog_rss.xml:2fb1ea62e4cbb39e",
-      "source_type": "rss",
-      "category": "llm-inference",
-      "feed_name": "vLLM Blog",
-      "subreddit": null,
-      "channel": null,
-      "screen_name": null,
-      "author": "Inferact and Amazon Frontier Model Research",
-      "url": "https://vllm.ai/blog/2026-12-01-amazon-ergo",
-      "published_at": "2026-12-01T00:00:00+00:00",
-      "score": 8.0,
-      "tags": [
-        "LLM inference",
-        "vLLM",
-        "mixture-of-experts",
-        "KV cache",
-        "speculative decoding"
-      ],
-      "title": {
-        "zh": "vLLM 首日支持 Amazon Ergo",
-        "en": "Day-Zero Amazon Ergo Support on vLLM"
-      },
-      "summary": {
-        "zh": "vLLM's day-0 Amazon Ergo support post explains the model's hybrid MoE/attention architecture and the concrete kernel, KV-cache, speculative-decoding, and RL optimizations used to serve it across Blackwell and Hopper hardware.",
-        "en": "vLLM's day-0 Amazon Ergo support post explains the model's hybrid MoE/attention architecture and the concrete kernel, KV-cache, speculative-decoding, and RL optimizations used to serve it across Blackwell and Hopper hardware."
-      },
-      "references": []
-    },
-    {
-      "id": "hackernews:story:50717444",
+      "id": "hackernews:story:50750276",
       "source_type": "hackernews",
       "category": null,
       "feed_name": null,
       "subreddit": null,
       "channel": null,
       "screen_name": null,
-      "author": "burntsushi",
-      "url": "https://astral.sh/blog/ty-1.0",
-      "published_at": "2026-12-01T16:55:20+00:00",
+      "author": "tatersolid",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "published_at": "2026-12-03T18:29:02+00:00",
       "score": 8.0,
       "tags": [
-        "Python",
-        "type checking",
-        "language server",
-        "developer tooling",
-        "static analysis"
+        "post-quantum cryptography",
+        "Tailscale",
+        "WireGuard",
+        "key exchange",
+        "network security"
       ],
       "title": {
-        "zh": "Astral 的 Python 类型检查器 ty 发布 1.0",
-        "en": "Astral's Ty 1.0 ships as fast Python type checker and language server"
+        "zh": "Tailscale v1.106 加入后量子密钥交换",
+        "en": "Tailscale v1.106 Adds Post-Quantum Key Exchange"
       },
       "summary": {
-        "zh": "Astral 的 Python 类型检查器 ty 发布 1.0，Astral 称其已可推荐用于生产环境。Astral 表示，ty 已成为 OpenAI 的默认且部署最广的类型检查器，覆盖数百万行关键 Python 代码；据其介绍，OpenAI 内部迁移后，中位速度提升 24 倍，峰值内存占用降低 73%。ty 内置 Django 支持，但前提是同时安装 django-types 包。",
-        "en": "Astral has released Ty 1.0, a fast Python type checker and language server, and now recommends it for production use. Astral says Ty is OpenAI's default and most widely deployed Python type checker, covering millions of lines of critical Python, and reports that migrating internally produced a median 24x speedup and a 73% reduction in peak memory usage. Ty has built-in Django support when the django-types package is also installed."
+        "zh": "Tailscale v1.106 的公告称，它为基于 WireGuard 的 VPN 流量加入了后量子密钥交换；升级到该版本的用户可获得这一能力。根据社区技术评论，这项改动提供的是具备量子抗性的临时密钥交换，并非让 WireGuard Noise 握手的全部安全属性都变成量子安全。该交换在理论上仍可能被中间人攻击，但评论认为中间人不在“先收集、后解密”（HNDL）攻击的覆盖范围内。",
+        "en": "Tailscale v1.106 adds post-quantum key exchange to its WireGuard-based VPN, giving users of that release a quantum-resistant ephemeral key exchange. The change does not make all security properties of WireGuard's Noise handshake quantum-resistant, according to community discussion of the release. The exchange is still described as theoretically vulnerable to man-in-the-middle attacks, which are outside the harvest-now-decrypt-later threat model."
+      },
+      "references": []
+    },
+    {
+      "id": "hackernews:story:50744609",
+      "source_type": "hackernews",
+      "category": null,
+      "feed_name": null,
+      "subreddit": null,
+      "channel": null,
+      "screen_name": null,
+      "author": "jupenur",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "published_at": "2026-12-03T12:26:38+00:00",
+      "score": 8.0,
+      "tags": [
+        "post-quantum cryptography",
+        "Cloudflare",
+        "internet security",
+        "TLS",
+        "infrastructure"
+      ],
+      "title": {
+        "zh": "Cloudflare 计划 2027 年实现全面后量子加密",
+        "en": "Cloudflare targets full post-quantum transition by 2027"
+      },
+      "summary": {
+        "zh": "Cloudflare 宣布计划在 2027 年实现全面后量子（post-quantum）加密，将其互联网基础设施的密码学迁移到可抵御量子计算攻击的算法体系。这是一项路线图承诺，而非已经完成的全网切换；现有信息只给出目标年份，未披露具体算法、分阶段安排或客户端兼容要求。",
+        "en": "Cloudflare announced a plan to become fully post-quantum by 2027, setting a deadline for migrating its Internet infrastructure and TLS-facing services to quantum-resistant cryptography. The announcement is a roadmap commitment, not a completed deployment; the supplied material does not detail the algorithms, customer migration steps, or independent test results. The target affects organizations that rely on Cloudflare for encrypted web traffic, though the practical scope will depend on how the rollout is implemented."
+      },
+      "references": []
+    },
+    {
+      "id": "hackernews:story:50747624",
+      "source_type": "hackernews",
+      "category": null,
+      "feed_name": null,
+      "subreddit": null,
+      "channel": null,
+      "screen_name": null,
+      "author": "cmrdporcupine",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "published_at": "2026-12-03T15:52:34+00:00",
+      "score": 8.0,
+      "tags": [
+        "open-weight models",
+        "multimodal AI",
+        "mixture-of-experts",
+        "model release",
+        "AI hardware"
+      ],
+      "title": {
+        "zh": "MiniMax 公布 M4 技术报告：2.74 万亿参数、百万上下文",
+        "en": "MiniMax M4 technical report details 2.74T-parameter multimodal MoE"
+      },
+      "summary": {
+        "zh": "MiniMax 于 12 月 3 日公布 M4 技术报告，介绍这款原生多模态 MoE 模型：总参数 2.74 万亿、每 token 激活 660 亿、上下文窗口 100 万 token。官方称其在长周期编程和智能体任务上处于开源模型前列，并称在华为升腾 950DT 上单芯片解码吞吐达 1589 tps、每用户 100 tps，高于在 GB300 上运行的更小开源模型。模型权重尚未公布，相关能力与效率数据目前仍属厂商说法，尚不能由外部独立复现。",
+        "en": "MiniMax published a technical report on December 3 for M4, a natively multimodal Mixture-of-Experts model with 2.74 trillion total parameters, 66 billion activated per token, and a 1 million-token context window. MiniMax says M4 is among the leading open models on long-horizon coding and agent tasks, but the model weights have not been released, so developers cannot yet run it locally. The company also claims that on a single Huawei Ascend 950DT chip M4 achieves 1,589 tokens per second in decoding throughput and 100 tokens per second per user, which it says is higher than smaller open models running on GB300."
       },
       "references": [
         {
-          "title": "Python Type Checker Comparison: Typing Spec Conformance - Pyrefly",
-          "url": "https://pyrefly.org/blog/typing-conformance-comparison/"
+          "title": "MiniMax M 4 : The Intelligence Frontier Under Compute Constraints...",
+          "url": "https://www.minimax.io/blog/m4"
+        },
+        {
+          "title": "GitHub - MiniMax -AI/ MiniMax - M 4 · GitHub",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+        },
+        {
+          "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints...",
+          "url": "https://www.minimax.io/blog/m4"
+        },
+        {
+          "title": "Huawei Ascend 950 vs NVIDIA : The END of GPUs?! - YouTube",
+          "url": "https://www.youtube.com/watch?v=K5BKvDf7B9I"
         }
       ]
+    },
+    {
+      "id": "telegram:zaihuapd:45531",
+      "source_type": "telegram",
+      "category": null,
+      "feed_name": null,
+      "subreddit": null,
+      "channel": "zaihuapd",
+      "screen_name": null,
+      "author": "zaihuapd",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "published_at": "2026-12-03T04:50:10+00:00",
+      "score": 8.0,
+      "tags": [
+        "post-quantum cryptography",
+        "NIST PQC",
+        "cryptography migration",
+        "cybersecurity policy",
+        "industry consortium"
+      ],
+      "title": {
+        "zh": "八家科技公司联合声明支持 NIST 后量子密码标准并加速迁移",
+        "en": "Eight tech firms back NIST post-quantum standards and faster migration"
+      },
+      "summary": {
+        "zh": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 与 Oracle 于 12 月 3 日发表联合声明，表示强烈支持美国政府发布的指导意见，敦促各组织采用 NIST 后量子密码（PQC）标准中的算法并尽快加快迁移，并称正在协助各组织与政府在互联网上实施这一变更。声明止于背书与合作表态，未给出具体迁移时间表、产品版本或已交付的能力。在此之前，美国国家安全局于 12 月 1 日发布网络安全公告，建议国家安全系统运营方立即加速 PQC 迁移，第一步是清点密码资产、将 TLS 升级至 1.3 并启用合规加密配置。密码工程师 Filippo Valsorda 解读称，该公告实际上将 P-256、Ed25519 等 256 位椭圆曲线排除在外，RSA 3072 与 P-384 只能作过渡，ML-DSA 与 ML-KEM 才是迁移目标。Cloudflare CEO Matthew Prince 称相关公司“被告知了一些情况”且“是件大事”，但表示暂时无法公开细节。",
+        "en": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a joint statement endorsing U.S. government guidance that organizations adopt NIST post-quantum cryptography standards and accelerate migration. The companies said they are working to help organizations and governments implement the change across the internet. The statement follows a Dec. 1 NSA advisory telling national security systems operators to inventory cryptographic assets, upgrade TLS to 1.3 with compliant configurations, and move toward PQC. Cryptographic engineer Filippo Valsorda characterized the advisory as effectively ruling out 256-bit elliptic curves such as P-256 and Ed25519, with RSA 3072 and P-384 only transitional and ML-DSA and ML-KEM as the migration targets."
+      },
+      "references": []
+    },
+    {
+      "id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=10000664:72e0a832c46766a0",
+      "source_type": "rss",
+      "category": "finance",
+      "feed_name": "CNBC Finance",
+      "subreddit": null,
+      "channel": null,
+      "screen_name": null,
+      "author": "CNBC Finance",
+      "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+      "published_at": "2026-12-03T16:13:18+00:00",
+      "score": 8.0,
+      "tags": [
+        "Trump Media",
+        "Coinbase",
+        "Blockchain.com",
+        "crypto regulation",
+        "political donations"
+      ],
+      "title": {
+        "zh": "Coinbase与Blockchain.com关联方向Trump Media放贷4.5亿美元助其偿债",
+        "en": "Trump Media borrows $450 million from crypto political donors to repay debt"
+      },
+      "summary": {
+        "zh": "据一份证券文件，Trump Media & Technology Group 从 Coinbase 一家子公司借款2.5亿美元、从 Blockchain.com 一家关联公司借款2亿美元，合计4.5亿美元，用于帮助其偿还近9亿美元的到期债务。",
+        "en": "Trump Media borrowed $450 million — $250 million from a Coinbase subsidiary and $200 million from a Blockchain.com affiliate — to help meet a nearly $900 million debt repayment deadline, pledging bitcoin as collateral, according to a securities filing reported by CNBC."
+      },
+      "references": []
+    },
+    {
+      "id": "hackernews:story:50749376",
+      "source_type": "hackernews",
+      "category": null,
+      "feed_name": null,
+      "subreddit": null,
+      "channel": null,
+      "screen_name": null,
+      "author": "magru",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "published_at": "2026-12-03T17:32:51+00:00",
+      "score": 7.0,
+      "tags": [
+        "open-source LLM",
+        "European AI",
+        "model release",
+        "training transparency",
+        "HPC"
+      ],
+      "title": {
+        "zh": "Prelude 9B 以 Apache 2.0 发布并公开训练资料",
+        "en": "Prelude 9B released as fully open Apache-2.0 European model"
+      },
+      "summary": {
+        "zh": "Prelude 9B 已作为 Apache-2.0 许可的欧洲开放语言模型发布，面向需要可复现训练流程的研究者和开发者。发布内容据社区评论转述包括基础模型、退火前后及中间检查点、训练数据、训练配置与代码、W&B 训练日志和评估结果，但指令微调版本仍待发布。项目下一步计划是 32B 模型，目前仅提供训练进度页面供跟踪，尚不等同于已发布能力。",
+        "en": "OpenEuroLLM has released Prelude 9B, a 9-billion-parameter European language model under Apache 2.0, publishing the base model, pre-anneal and post-anneal checkpoints, intermediate checkpoints, training data, training configuration and code, W&B training logs, and evaluation results; an instruct variant is still pending. The release makes the training pipeline inspectable and reproducible rather than shipping weights alone. A 32B model is planned next, with training progress to be tracked through a public Hugging Face Space."
+      },
+      "references": [
+        {
+          "title": "Prelude 9 B : the first open model from OpenEuroLLM ... | OpenEuroLLM",
+          "url": "https://openeurollm.eu/blog/prelude-announcement"
+        },
+        {
+          "title": "Prelude 9 B | OpenEuroLLM",
+          "url": "https://openeurollm.eu/prelude"
+        },
+        {
+          "title": "openeurollm / prelude -base · Hugging Face",
+          "url": "https://huggingface.co/openeurollm/prelude-base"
+        }
+      ]
+    },
+    {
+      "id": "hackernews:story:50751083",
+      "source_type": "hackernews",
+      "category": null,
+      "feed_name": null,
+      "subreddit": null,
+      "channel": null,
+      "screen_name": null,
+      "author": "lostmsu",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "published_at": "2026-12-03T19:24:34+00:00",
+      "score": 7.0,
+      "tags": [
+        "NixOS",
+        "Linux distribution",
+        "package management",
+        "reproducible builds",
+        "open source"
+      ],
+      "title": {
+        "zh": "NixOS 26.11 发布，社区关注大规模包变动",
+        "en": "NixOS 26.11 released with heavy package churn"
+      },
+      "summary": {
+        "zh": "NixOS 项目发布了 26.11 版本，这是该发行版按惯例进行的周期性版本更新，面向所有 NixOS 用户与 Nix 包管理生态的开发者。提供的材料中没有发布公告正文，因此本次版本的具体包变更、升级路径与兼容性条件无法独立核实。有评论者援引的数字称该版本新增约 8,000 个包、更新约 25,000 个、移除约 3,000 个，但这些数字来自社区评论而非公告原文，未经确认。",
+        "en": "NixOS 26.11 has been released, according to the project's announcement post dated December 3, 2026. The release is characterized by substantial package turnover rather than a single headline feature: one commenter, citing the release figures, reports roughly 8,000 packages added, 25,000 updated, and 3,000 removed, though those numbers are not independently confirmed in the material available here. NixOS remains distinguished by its declarative, reproducible configuration model, which keeps previous system generations available for rollback."
+      },
+      "references": [
+        {
+          "title": "Appendix B. Release Notes - NixOS",
+          "url": "https://nixos.org/manual/nixos/unstable/release-notes"
+        }
+      ]
+    },
+    {
+      "id": "hackernews:story:50748168",
+      "source_type": "hackernews",
+      "category": null,
+      "feed_name": null,
+      "subreddit": null,
+      "channel": null,
+      "screen_name": null,
+      "author": "ModelForge",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "published_at": "2026-12-03T16:22:57+00:00",
+      "score": 7.0,
+      "tags": [
+        "open-weight models",
+        "LLM benchmarks",
+        "AI research",
+        "open source AI",
+        "model comparison"
+      ],
+      "title": {
+        "zh": "Raschka 分析开放权重模型的能力差距",
+        "en": "Analysis Gauges Open-Weight Models’ Lag Behind Closed Models"
+      },
+      "summary": {
+        "zh": "2026 年 12 月 3 日，AI 教育者 Sebastian Raschka 发布分析，讨论开放权重模型相对闭源模型落后多少，并在 Hacker News 上引发关于基准比较、蒸馏和实际可用性的争论。提供的材料没有文章正文或具体基准数据，无法核验其所称差距；评论中的估算和成本经验均属个人说法。",
+        "en": "Sebastian Raschka’s post analyzes how far open-weight language models lag behind closed models, with benchmark comparisons, distillation, and practical relevance as the main lenses. It is an analysis rather than a new model release; readers should not treat it as a fresh capability announcement. The discussion is aimed at AI/ML readers trying to judge whether benchmark gaps matter for real workloads."
+      },
+      "references": [
+        {
+          "title": "Blog and Notes - Sebastian Raschka, PhD",
+          "url": "https://sebastianraschka.com/blog/"
+        },
+        {
+          "title": "Open weights vs closed LLMs in 2026: how far behind?",
+          "url": "https://www.benchleader.com/blog/2026-09-09-open-weights-vs-closed-models"
+        }
+      ]
+    },
+    {
+      "id": "rss:simonwillison.net_atom_everything_:3e0f5d5d0d5d64ac",
+      "source_type": "rss",
+      "category": "ai-tools",
+      "feed_name": "Simon Willison",
+      "subreddit": null,
+      "channel": null,
+      "screen_name": null,
+      "author": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "published_at": "2026-12-01T21:53:09+00:00",
+      "score": 7.0,
+      "tags": [
+        "python",
+        "type-checking",
+        "astral",
+        "developer-tools",
+        "open-source"
+      ],
+      "title": {
+        "zh": "Astral ty 1.0 发布，推荐用于生产",
+        "en": "Astral's ty Python type checker reaches 1.0, recommended for production"
+      },
+      "summary": {
+        "zh": "Astral 的 Python 类型检查器 ty 发布 1.0，并被官方推荐用于生产环境。据 Astral 称，ty 已成为 OpenAI 默认且部署最广的类型检查器，覆盖数百万行关键 Python 代码；OpenAI 内部迁移后，速度中位数提升 24 倍，峰值内存占用降低 73%。对 Django 项目，ty 提供内置支持，但前提是同时安装 django-types 包。",
+        "en": "Astral's fast Python type checker ty has reached version 1.0, and Astral now recommends it for production use, as relayed in Simon Willison's December 1 post. Astral says ty is now the default and most widely deployed type checker at OpenAI, covering many millions of lines of critical Python, and that migrating internally produced a median 24x speedup and a 73% reduction in peak memory usage. Those performance and adoption figures are vendor-reported rather than independently measured, and the source item is a short pointer post relaying Astral's announcement. ty also has built-in Django support, but only when the separate django-types package is installed."
+      },
+      "references": []
     },
     {
       "id": "rss:simonwillison.net_atom_everything_:4f23a24025ba47db",
@@ -107,23 +320,285 @@
       "author": "Simon Willison",
       "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
       "published_at": "2026-12-01T20:48:54+00:00",
-      "score": 8.0,
+      "score": 7.0,
       "tags": [
         "AT Protocol",
         "Bluesky",
         "decentralized social",
         "privacy",
-        "data portability"
+        "open protocols"
       ],
       "title": {
-        "zh": "AT Protocol Spaces 公测上线：支持私密与群组共享数据",
-        "en": "AT Protocol launches Spaces public beta for private, group-shared data"
+        "zh": "AT Protocol 推出 Spaces 公开测试，支持私有与群组共享数据",
+        "en": "AT Protocol launches Spaces public beta for private group data"
       },
       "summary": {
-        "zh": "Bluesky 所使用的开放协议 AT Protocol 启动 Spaces 公开测试，首次引入私密及选择性共享数据的模型：此前在 AT Protocol 上发布的内容一律公开，并被广泛镜像到整个网络。新模型下数据仍存放在用户自己的 PDS（个人数据服务器，最流行的是 Bluesky 免费托管的 bsky.social）中，用户可在 PDS 内托管挂载到某个「space」的私密数据，该 space 的其他成员由此获得读取权限；一个 space 可以小到个人日记，也可以大到数千甚至数百万人的社区。原文作者指出，这更像是供开发者构建应用的平台能力，而非面向终端用户的功能，目前仍处于公测阶段。",
-        "en": "Bluesky's AT Protocol has launched a public beta of Spaces, letting developers build applications where data hosted on a user's Personal Data Server is readable by members of a specified group rather than the entire public network. The data remains on the user's PDS — including the free bsky.social host — and access is granted through membership in a space. The protocol project describes spaces as ranging from a personal journal to communities of thousands or millions of people, while source author Simon Willison frames the release as a platform for developers rather than an end-user feature."
+        "zh": "AT Protocol 已上线 Spaces 公开测试，为这个由 Bluesky 使用的开放社交协议引入私有和按群组共享数据的能力；此前发布在该协议上的内容默认公开，并会在公共网络中被广泛镜像。根据新模型，数据仍存放在用户自己的 PDS（个人数据服务器）中，免费托管的 bsky.social 是最常用的一种；用户可将私有数据绑定到一个“space”，并授权加入该群组的成员从自己的 PDS 读取。官方称，space 可以小到个人日志，也可以大到数千甚至数百万人的社区，但该功能目前仍属公开测试，并且更偏向供开发者构建应用的平台，而非现成的终端用户功能。",
+        "en": "AT Protocol has launched a public beta of Spaces, a new model for hosting private and selectively shared data on the network used by Bluesky. Until now, data published on AT Protocol has been public and widely mirrored; Spaces lets users store private data on their own Personal Data Server and grant access to a space's members, ranging from a personal journal to a community of thousands or millions. The free Bluesky-hosted bsky.social is the most popular PDS. The project describes Spaces as more of a platform for developers to build on than an end-user feature, so what applications emerge remains to be seen."
+      },
+      "references": [
+        {
+          "title": "Get in, friends, the Atmosphere is happening - The Tropopause - pckt",
+          "url": "https://tropopause.pckt.blog/get-in-friends-the-atmosphere-is-happening-q8sf9a9"
+        }
+      ]
+    },
+    {
+      "id": "rss:aihot.news_feed_daily.xml:1d9269a2417ba20b",
+      "source_type": "rss",
+      "category": "aihot",
+      "feed_name": "AIHOT 日报",
+      "subreddit": null,
+      "channel": null,
+      "screen_name": null,
+      "author": "noreply@aihot.news (AIHOT)",
+      "url": "https://aihot.news/daily/2026-12-02",
+      "published_at": "2026-12-02T05:20:48+00:00",
+      "score": 7.0,
+      "tags": [
+        "Amazon FMR",
+        "open-weight MoE",
+        "SGLang",
+        "inference",
+        "RL post-training"
+      ],
+      "title": {
+        "zh": "Amazon FMR 发布 Ergo 开源权重 MoE，SGLang 与 Miles 当日适配",
+        "en": "Amazon FMR Releases Open-Weight Ergo MoE With Day-0 SGLang, Miles Support"
+      },
+      "summary": {
+        "zh": "据 AIHOT 日报，Amazon Frontier Model Research 在 AWS re:Invent 发布其首个开源权重 MoE 模型 Ergo，总参数 1.1T、激活参数 55B，面向 agentic coding 与专业工作，支持 1M 上下文。日报还称，SGLang 与 Miles 在发布当天即为 Ergo 提供推理和 RL 后训练支持。该条目来自聚合日报，未附原始公告或技术文档，因此许可条款、实际吞吐和独立基准仍有待核实。",
+        "en": "Amazon Frontier Model Research announced Ergo, described as its first open-weight mixture-of-experts model, at AWS re:Invent. Per the AIHOT digest, Ergo has 1.1 trillion total parameters with 55 billion active, targets agentic coding and professional work, and supports a 1M-token context. SGLang added inference support and Miles added reinforcement-learning post-training support on the same day as the announcement. The digest is a terse aggregator entry without links to primary model cards, license terms, or benchmark results, so the release details and the \"open-weight\" characterization remain unverified here."
+      },
+      "references": [
+        {
+          "title": "SGLang and Miles Add Day‑0 Support for Amazon Ergo",
+          "url": "https://www.lmsys.org/blog/2026-12-01-amazon-ergo"
+        },
+        {
+          "title": "Introducing Amazon Ergo: A fast, cost-effective open-weights ...",
+          "url": "https://www.aboutamazon.com/amazon-ergo"
+        }
+      ]
+    },
+    {
+      "id": "telegram:zaihuapd:45534",
+      "source_type": "telegram",
+      "category": null,
+      "feed_name": null,
+      "subreddit": null,
+      "channel": "zaihuapd",
+      "screen_name": null,
+      "author": "zaihuapd",
+      "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+      "published_at": "2026-12-03T07:00:00+00:00",
+      "score": 7.0,
+      "tags": [
+        "Anthropic",
+        "AWS",
+        "Claude",
+        "on-premises deployment",
+        "enterprise AI"
+      ],
+      "title": {
+        "zh": "Anthropic 借 AWS AI Factories 开放 Claude 本地部署",
+        "en": "Anthropic opens local Claude deployment via AWS AI Factories"
+      },
+      "summary": {
+        "zh": "Anthropic 于 12 月 2 日宣布，获批地区的企业现已可通过 AWS AI Factories 在自有数据中心运行 Claude，模型推理全程在本地完成，输入和输出不会离开数据中心。AWS 负责搭建和运营专用基础设施，企业负责提供机房、电力和冷却设施，并通过 Amazon Bedrock 使用 Claude。此次公告没有披露可用的 Claude 模型版本、硬件配置、价格或具体获批地区，因此实际部署范围和条件仍不明确。",
+        "en": "Anthropic announced on Dec. 2 that enterprises in approved regions can run Claude locally through AWS AI Factories, with inference and inputs and outputs remaining inside their own data centers. AWS builds and operates the dedicated infrastructure; customers provide the data-center space, power, and cooling, and access Claude through Amazon Bedrock. The announcement did not specify model versions, hardware, pricing, or which regions qualify."
+      },
+      "references": [
+        {
+          "title": "AWS and Anthropic bring Claude on - premises via AI Factories",
+          "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents"
+        },
+        {
+          "title": "AWS is making Anthropic Claude available on - premises for the first...",
+          "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+        },
+        {
+          "title": "AWS is making Anthropic Claude available ... | TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+        }
+      ]
+    },
+    {
+      "id": "telegram:zaihuapd:45541",
+      "source_type": "telegram",
+      "category": null,
+      "feed_name": null,
+      "subreddit": null,
+      "channel": "zaihuapd",
+      "screen_name": null,
+      "author": "zaihuapd",
+      "url": "https://mp.weixin.qq.com/s/4Dc6s7GWG5n-ZUs_Sg4V8g",
+      "published_at": "2026-12-03T10:33:56+00:00",
+      "score": 7.0,
+      "tags": [
+        "AI 法律监管",
+        "AI 伴侣应用",
+        "内容审核",
+        "开发者责任",
+        "中国科技政策"
+      ],
+      "title": {
+        "zh": "国内首起AI涉黄获刑案二审改判罪名，刑期维持",
+        "en": "Alien Chat developers' obscenity sentences upheld as appeal court broadens charge"
+      },
+      "summary": {
+        "zh": "12 月 3 日上午，上海市第一中级人民法院对国内首起 AI 服务提供者涉黄获刑案作出二审宣判，将两名被告人的罪名由一审的“制作淫秽物品牟利罪”改为“制作、传播淫秽物品牟利罪”，刑期维持四年和一年半不变。2025 年 9 月的一审以“制作”淫秽物品牟利罪判处同样刑期，二审在罪名中增加了“传播”。案件涉及 AI 伴侣聊天应用 Alien Chat（简称 AC），其主要开发和运营者因大量用户与 AI 智能体进行色情聊天被追究刑事责任；现有报道未披露二审变更罪名的具体理由。",
+        "en": "On December 3, Shanghai No. 1 Intermediate People's Court upheld prison terms of four years and one and a half years for two defendants in the case involving Alien Chat, an AI companion app whose users engaged in sexual chats with AI agents, according to The Beijing News. The second-instance ruling changed the conviction from \"making obscene material for profit,\" as decided at first instance in September 2025, to \"making and disseminating obscene material for profit,\" while leaving the sentences unchanged. The case is described as China's first criminal prosecution of an AI service provider over obscene content generated through user interactions with AI companions; the report did not give the appellate court's reasoning."
+      },
+      "references": [
+        {
+          "title": "在花 科技圈 – Telegram",
+          "url": "https://t.me/zaihuapd/45541"
+        },
+        {
+          "title": "国内首起 AI 开发者 涉 黄 刑 案 二 审 ，“ AI ...”",
+          "url": "https://static.cdsb.com/micropub/Articles/202601/cbbef9421498a134e3baa8da76fd4f09.html"
+        }
+      ]
+    },
+    {
+      "id": "telegram:zaihuapd:45544",
+      "source_type": "telegram",
+      "category": null,
+      "feed_name": null,
+      "subreddit": null,
+      "channel": "zaihuapd",
+      "screen_name": null,
+      "author": "zaihuapd",
+      "url": "https://app.xinhuanet.com/news/article.html?articleId=202612027f09109049264d8aaa8a5003807d8d86",
+      "published_at": "2026-12-03T13:04:40+00:00",
+      "score": 7.0,
+      "tags": [
+        "humanoid robots",
+        "AI regulation",
+        "AI ethics",
+        "data privacy",
+        "China tech policy"
+      ],
+      "title": {
+        "zh": "工信部拟推强制性国标：禁止人形机器人诱导情感依赖",
+        "en": "China's MIIT drafts mandatory standard to curb robot emotional dependence"
+      },
+      "summary": {
+        "zh": "工信部正就一项拟议的人形机器人强制性伦理国家标准公开征求意见，方案拟限制情感陪伴功能，并禁止机器人诱导用户产生情感依赖。拟议标准覆盖机器人全生命周期，涉及数据隐私、算法、人机交互、社会公平和问责。具体条款要求机器人在开机期间持续表明自己是机器人，亲密身体接触须经用户事先明确确认，用户可一键关闭情感模式，生物识别数据须加密存储，且机器人报废时须不可逆地清除全部数据。该标准目前仍是征求意见稿，尚未生效。",
+        "en": "China's Ministry of Industry and Information Technology plans to open public comment on a draft mandatory national ethical standard for humanoid robots that would restrict functions designed to induce emotional dependence. The draft would require robots to continuously identify themselves as machines while powered on, require prior explicit user confirmation for intimate physical contact, offer a one-click way to turn off emotional-companionship mode, encrypt stored biometric data, and irreversibly erase all data when a robot is scrapped. It covers the robot lifecycle—including data privacy, algorithms, human-robot interaction, social fairness, and accountability—but remains a proposal for public comment, not an adopted standard."
       },
       "references": []
+    },
+    {
+      "id": "twitter:tweet:2128193948124619259",
+      "source_type": "twitter",
+      "category": null,
+      "feed_name": null,
+      "subreddit": null,
+      "channel": null,
+      "screen_name": "OpenAI",
+      "author": "OpenAI",
+      "url": "https://twitter.com/OpenAI/status/tweet-2128193948124619259",
+      "published_at": "2026-12-02T18:25:51+00:00",
+      "score": 7.0,
+      "tags": [
+        "OpenAI",
+        "Amazon Bedrock",
+        "AWS",
+        "enterprise AI",
+        "data sovereignty"
+      ],
+      "title": {
+        "zh": "OpenAI 模型可经 AWS AI Factories 在客户数据中心运行",
+        "en": "OpenAI models offered in customer data centers through AWS AI Factories"
+      },
+      "summary": {
+        "zh": "OpenAI 宣布，客户现在可以通过 AWS AI Factories 和 Amazon Bedrock 在自有数据中心运行其模型。按公告说法，AWS 负责建设和运营专用基础设施，推理保留在客户的安全边界内，团队可继续使用在 AWS 区域中相同的 Amazon Bedrock API。公告未披露支持哪些模型、上线时间与区域、定价、所用硬件或运维限制。",
+        "en": "OpenAI says customers can now run its models inside their own data centers through AWS AI Factories and Amazon Bedrock. AWS builds and operates the dedicated infrastructure, inference stays within the customer's security perimeter, and teams use the same Amazon Bedrock APIs they use in AWS Regions. The announcement did not specify supported models, availability, pricing, hardware, or operational constraints."
+      },
+      "references": [
+        {
+          "title": "AWS AI Factories now bring Anthropic and OpenAI models to ...",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
+        },
+        {
+          "title": "OpenAI frontier models on Amazon Bedrock – AWS",
+          "url": "https://aws.amazon.com/bedrock/openai/"
+        }
+      ]
+    },
+    {
+      "id": "twitter:tweet:2127923202923860274",
+      "source_type": "twitter",
+      "category": null,
+      "feed_name": null,
+      "subreddit": null,
+      "channel": null,
+      "screen_name": "OpenAI",
+      "author": "OpenAI",
+      "url": "https://twitter.com/OpenAI/status/tweet-2127923202923860274",
+      "published_at": "2026-12-02T00:30:01+00:00",
+      "score": 7.0,
+      "tags": [
+        "OpenAI",
+        "cybersecurity",
+        "AWS",
+        "AI models",
+        "cloud partnerships"
+      ],
+      "title": {
+        "zh": "OpenAI 推出 GPT-6.2 Cyber 并扩大 AWS 合作",
+        "en": "OpenAI announces GPT-6.2 Cyber model and up to $25M in AWS credits"
+      },
+      "summary": {
+        "zh": "OpenAI 宣布推出 GPT-6.2 Cyber，称其具备“前所未有的”网络安全能力，并能更高效地使用 token，但没有公布基准测试、性能数据或独立验证。作为与 AWS 扩大合作的一部分，OpenAI 将为关键服务行业的网络安防用例提供最高 2500 万美元的 AWS 积分，并通过联合前置部署工程团队直接服务客户。符合条件的客户可通过 OpenAI API、Codex 和 Amazon Bedrock 提前访问该模型；在 Bedrock 上，这一提前访问建立在现有 GPT-6 Cyber（经 Daybreak Red）以及 GPT-6 Sol、GPT-6 Luna（经 Daybreak Blue）的可用能力之上。公告未说明资格标准、时间表或积分发放细则。",
+        "en": "OpenAI announced GPT-6.2 Cyber, a model it says has \"unprecedented cybersecurity capabilities and more efficient token use,\" without publishing benchmarks or independent validation. As part of an expanded AWS partnership, OpenAI says it will fund up to $25 million in AWS credits for cybersecurity use cases in essential-services sectors, and the two companies will work directly with customers through a joint forward-deployed engineering offering. Eligible customers will get early access to GPT-6.2 Cyber through the OpenAI API, Codex, and Amazon Bedrock; on Bedrock the model extends access that eligible AWS customers already have today, where GPT-6 Cyber is available through Daybreak Red and GPT-6 Sol and GPT-6 Luna through Daybreak Blue. OpenAI did not state eligibility criteria, credit terms, or a timeline for general availability."
+      },
+      "references": [
+        {
+          "title": "OpenAI GPT ‑ 6 . 2 models go live on Amazon Bedrock – Oossa",
+          "url": "https://oossa.com/en/openai-gpt-6-2-models-go-live-on-amazon-bedrock"
+        }
+      ]
+    },
+    {
+      "id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=10000664:b395871b4c098319",
+      "source_type": "rss",
+      "category": "finance",
+      "feed_name": "CNBC Finance",
+      "subreddit": null,
+      "channel": null,
+      "screen_name": null,
+      "author": "CNBC Finance",
+      "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+      "published_at": "2026-12-03T19:08:31+00:00",
+      "score": 7.0,
+      "tags": [
+        "prediction markets",
+        "CFTC",
+        "financial regulation",
+        "retail investor protection",
+        "marketing and incentives"
+      ],
+      "title": {
+        "zh": "美国商品期货交易委员会拟收紧预测市场监管，限制激励项目与营销行为",
+        "en": "CFTC Proposes Rules on Prediction-Market Incentives and Marketing"
+      },
+      "summary": {
+        "zh": "美国商品期货交易委员会（CFTC）周四提出新规草案，拟收紧对受监管预测市场交易所的激励项目与营销行为的监管，并就此开启公众意见征询期。根据提案，交易所过去只需自行认证的激励项目，今后须先经CFTC审核后才能实施；同时禁止含有重大虚假内容、以及声称“衍生品交易适合所有人”的营销宣传。该规则目前仍为提案，尚未成为最终规则。",
+        "en": "The Commodity Futures Trading Commission proposed new rules that would require the agency to review prediction-market exchanges' incentive programs before they take effect, replacing the current self-certification process, and would bar marketing containing material falsehoods. The proposal, announced Thursday, is open for public comment and is not yet final; the CFTC said it has seen increased retail participation and marketing that could mislead the public."
+      },
+      "references": [
+        {
+          "title": "CFTC Reaffirms Exclusive Jurisdiction over Prediction Markets ...",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9183-26"
+        },
+        {
+          "title": "CFTC Reaffirms Exclusive Jurisdiction Over Prediction Markets ...",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9230-26"
+        }
+      ]
     },
     {
       "id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=10000664:f3cd9ad0484f25bc",
@@ -136,419 +611,21 @@
       "author": "CNBC Finance",
       "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
       "published_at": "2026-12-02T01:10:27+00:00",
-      "score": 8.0,
+      "score": 7.0,
       "tags": [
         "Warren Buffett",
         "Berkshire Hathaway",
-        "executive succession",
-        "investing",
+        "obituary",
+        "succession",
         "philanthropy"
       ],
       "title": {
-        "zh": "巴菲特去世，享年96岁",
-        "en": "Warren Buffett dies at 96 after Berkshire leadership succession"
+        "zh": "沃伦·巴菲特去世，享年96岁",
+        "en": "Warren Buffett, former Berkshire Hathaway CEO, dies at 96"
       },
       "summary": {
-        "zh": "伯克希尔·哈撒韦宣布，沃伦·巴菲特去世，享年96岁。他执掌公司约六十年，年化复合回报接近20%，接近标普500指数的两倍；个人财富约1600亿美元。",
-        "en": "Warren Buffett, Berkshire Hathaway’s longtime chief, died Tuesday at age 96, the company announced; he had already handed the CEO role to Greg Abel and the chairman role to his son Howard, with Berkshire worth $1.2 trillion at Tuesday’s close."
-      },
-      "references": []
-    },
-    {
-      "id": "telegram:zaihuapd:45506",
-      "source_type": "telegram",
-      "category": null,
-      "feed_name": null,
-      "subreddit": null,
-      "channel": "zaihuapd",
-      "screen_name": null,
-      "author": "zaihuapd",
-      "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
-      "published_at": "2026-12-02T05:34:33+00:00",
-      "score": 8.0,
-      "tags": [
-        "Nvidia",
-        "China tech",
-        "AI chips",
-        "export controls",
-        "capex"
-      ],
-      "title": {
-        "zh": "腾讯拟将至多一半英伟达芯片预算转向国产芯片",
-        "en": "Tencent, Alibaba, ByteDance reportedly redirect Nvidia budgets to domestic chips"
-      },
-      "summary": {
-        "zh": "据路透社报道，因美国收紧高端算力租用限制，腾讯计划把明年至少300亿元人民币的英伟达芯片采购预算中至多一半转投国产芯片，阿里巴巴和字节跳动也在推进类似转移。上述均为报道所述的调整计划，尚未得到公司确认；报道并称腾讯明年总支出预计回落，阿里可能下调20吉瓦数据中心的长期目标。",
-        "en": "Reuters reported that Tencent, Alibaba and ByteDance plan to shift part of their 2027 Nvidia chip and computing budgets to domestic suppliers, with Tencent considering moving up to half of a planned at least RMB 30 billion Nvidia purchase budget for next year."
-      },
-      "references": [
-        {
-          "title": "Nvidia expands export controls and chip tracking with Huang in DC",
-          "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
-        },
-        {
-          "title": "China's domestic AI chips in 2026: Huawei, Cambricon, SMIC",
-          "url": "https://safeguard.sh/resources/blog/china-domestic-ai-chips-huawei-ascend-cambricon-smic-2026"
-        },
-        {
-          "title": "Nvidia Faces Potential China Chip Spending Pullback as ...",
-          "url": "https://www.benzinga.com/markets/tech/26/12/63782342/nvidia-faces-potential-china-chip-spending-pullback-as-tencent-alibaba-and-bytedance-reconsider-billions-in-orders-report"
-        }
-      ]
-    },
-    {
-      "id": "rss:vllm.ai_blog_rss.xml:7614136c26e5a116",
-      "source_type": "rss",
-      "category": "llm-inference",
-      "feed_name": "vLLM Blog",
-      "subreddit": null,
-      "channel": null,
-      "screen_name": null,
-      "author": "Helen Zhao and Zixi Qi",
-      "url": "https://vllm.ai/blog/2026-12-01-inferact-redhat-speculative-decoding",
-      "published_at": "2026-12-01T00:00:00+00:00",
-      "score": 7.0,
-      "tags": [
-        "speculative decoding",
-        "LLM inference",
-        "vLLM",
-        "KV cache",
-        "serving systems"
-      ],
-      "title": {
-        "zh": "Inferact 与 Red Hat 的推测解码草稿模型及 vLLM 缓存重构",
-        "en": "Speculative Decoding for Kimi K3.1 Pro and Muse Spark Open"
-      },
-      "summary": {
-        "zh": "A release-announcement blog explaining new speculative-decoding draft models and a vLLM KV-cache redesign that decouples draft attention from the target, backed by acceptance and serving metrics.",
-        "en": "A release-announcement blog explaining new speculative-decoding draft models and a vLLM KV-cache redesign that decouples draft attention from the target, backed by acceptance and serving metrics."
-      },
-      "references": []
-    },
-    {
-      "id": "hackernews:story:50730738",
-      "source_type": "hackernews",
-      "category": null,
-      "feed_name": null,
-      "subreddit": null,
-      "channel": null,
-      "screen_name": null,
-      "author": "intunderflow",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "published_at": "2026-12-02T15:52:27+00:00",
-      "score": 7.0,
-      "tags": [
-        "post-quantum cryptography",
-        "cybersecurity",
-        "cryptography policy",
-        "NSA",
-        "encryption"
-      ],
-      "title": {
-        "zh": "NSA 建议立即启动后量子密码迁移",
-        "en": "NSA advises immediate transition to post-quantum cryptography"
-      },
-      "summary": {
-        "zh": "美国国家安全局（NSA）发布新闻稿，建议组织立即开始向后量子密码（PQC）迁移。该文件是迁移指引，并非宣布 RSA/ECDSA 等现有算法已被破解；评论者引述同日另一份新闻稿称，当前评估认为近期 SI 进展不构成立即而广泛的威胁，但业界和政府仍应尽快升级。新闻稿本身缺少具体技术细节、截止日期和强制适用范围。",
-        "en": "The NSA has published guidance urging organizations to begin an immediate transition to post-quantum cryptography to protect national security. The notice is framed as a transition and implementation priority rather than a declaration that RSA or ECDSA encryption has been broken, and the supplied material does not include algorithm deadlines or technical migration specifics."
-      },
-      "references": []
-    },
-    {
-      "id": "hackernews:story:50718402",
-      "source_type": "hackernews",
-      "category": null,
-      "feed_name": null,
-      "subreddit": null,
-      "channel": null,
-      "screen_name": null,
-      "author": "mtw14",
-      "url": "https://www.aboutamazon.com/amazon-ergo",
-      "published_at": "2026-12-01T17:52:30+00:00",
-      "score": 7.0,
-      "tags": [
-        "open-weights",
-        "Amazon",
-        "LLM",
-        "model-release",
-        "AI-licensing"
-      ],
-      "title": {
-        "zh": "亚马逊发布 Ergo：1.1T 参数开放权重模型",
-        "en": "Amazon releases Ergo, a 1.1T-parameter open-weights MoE model"
-      },
-      "summary": {
-        "zh": "亚马逊在 12 月 1 日的 re:Invent 上发布首个自研开放权重模型 Ergo，采用 MoE 架构，总参数 1.1T、每个 token 激活 55B，支持 1M 上下文，面向 agentic coding 与专业工作。该模型已上线 Amazon Bedrock，定价为每百万 token 输入 1 美元、输出 3 美元。亚马逊称其跑分在开放权重模型中排第一或第二、仅次于 Kimi，并称其在 Bedrock 的 Trainium3 上输出速度超过 400 token/s、约为同类模型两倍。不过“开放”存在争议：许可证禁止使用或协助他人使用 Ergo 故意绕过亚马逊的安全措施或模型对齐，因此并非可随意修改的开源许可；SGLang 与 Miles 已提供 Day-0 推理和 RL 后训练支持。",
-        "en": "Amazon released Ergo, its first open-weights model, through Amazon Frontier Model Research at AWS re:Invent. The mixture-of-experts model has 1.1 trillion total parameters, 55 billion active per token, and a 1M-token context, and Amazon positions it for agentic coding and professional work. Ergo is available on Amazon Bedrock at $1 per million input tokens and $3 per million output tokens, and SGLang and Miles added day-0 support for inference and RL post-training. Amazon claims Ergo ranks first or second among open-weight models—trailing Moonshot's Kimi but still behind OpenAI and Anthropic's closed models—and says code workloads cost one-tenth of Claude Opus 5.5; the license also prohibits using the model to intentionally circumvent safety measures or model alignment, a condition commenters said undercuts the 'open' label."
-      },
-      "references": []
-    },
-    {
-      "id": "hackernews:story:50726701",
-      "source_type": "hackernews",
-      "category": null,
-      "feed_name": null,
-      "subreddit": null,
-      "channel": null,
-      "screen_name": null,
-      "author": "estebandalelr",
-      "url": "https://deepmind.google/models/gemma/cellgemma/",
-      "published_at": "2026-12-02T08:41:23+00:00",
-      "score": 7.0,
-      "tags": [
-        "AI for science",
-        "LLM",
-        "cancer research",
-        "DeepMind",
-        "model evaluation"
-      ],
-      "title": {
-        "zh": "DeepMind 发布 CellGemma 细胞响应预测模型",
-        "en": "DeepMind releases CellGemma for cellular response prediction"
-      },
-      "summary": {
-        "zh": "DeepMind 发布了 CellGemma，这是一个基于 Gemma 微调、用于预测细胞响应以加速癌症疗法发现的模型。就目前提供的材料看，尚无独立测得的性能、可用范围或完整对比数据，因此其实际效果仍需通过论文评测和复现来确认。",
-        "en": "DeepMind has released CellGemma, a Gemma-based model that predicts cellular responses and is positioned as a tool for cancer-therapy discovery. The supplied item does not specify model size, training data, license, availability, or independently measured benchmark results, so the release's practical scope and performance remain unverified here. The release has prompted debate over its benchmarking and biological grounding."
-      },
-      "references": [
-        {
-          "title": "CellGemma — Google DeepMind",
-          "url": "https://deepmind.google/models/gemma/cellgemma/"
-        },
-        {
-          "title": "CellGemma : Predicting cell responses to help accelerate cancer ...",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
-        },
-        {
-          "title": "CellGemma: Predicting cell responses to help accelerate ...",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
-        },
-        {
-          "title": "Google releases CellGemma for cell research — CASRAI",
-          "url": "https://casrai.org/news/google-deepmind-cellgemma-cell-response-model-2026"
-        },
-        {
-          "title": "CellGemma — Google DeepMind",
-          "url": "https://deepmind.google/models/gemma/cellgemma/"
-        }
-      ]
-    },
-    {
-      "id": "hackernews:story:50716305",
-      "source_type": "hackernews",
-      "category": null,
-      "feed_name": null,
-      "subreddit": null,
-      "channel": null,
-      "screen_name": null,
-      "author": "_delirium",
-      "url": "https://www.argmin.net/p/cryptopocalypse",
-      "published_at": "2026-12-01T15:37:49+00:00",
-      "score": 7.0,
-      "tags": [
-        "AI risk",
-        "cryptography",
-        "security",
-        "AI industry",
-        "technology commentary"
-      ],
-      "title": {
-        "zh": "《Cryptopocalypse》引发 AI 攻破密码系统的讨论",
-        "en": "Cryptopocalypse: AI Cryptography Threat Claims Draw Hacker News Debate"
-      },
-      "summary": {
-        "zh": "Argmin 博客文章《Cryptopocalypse》在 Hacker News 上引发讨论，核心是一个推测：AI 能力继续提升，可能让现有主要密码系统出现被攻破的捷径。现有材料把它呈现为评论与分析，而非已验证的密码分析突破；没有具体被攻破的算法、版本或时间表得到确认。讨论还延伸到 AI 实验室是否借泄密和公关放大这类说法，以及国家安全机构是否会在发现重大漏洞后介入。",
-        "en": "The \"Cryptopocalypse\" blog post, circulated on Hacker News, examines claims that continued AI advances could yield shortcuts against widely used cryptography, framing them as commentary and argument rather than a demonstrated break. The post also scrutinizes how AI labs communicate such warnings, including press coverage that reported companies were \"sitting on 'bombshell' revelations that could cause global chaos.\" The supplied material characterizes the piece as opinion and analysis, not a verified technical result, so no specific cryptosystem, key size, or attack method is established."
-      },
-      "references": [
-        {
-          "title": "Fast Company | Business News, Innovation, Technology, Work Life...",
-          "url": "https://www.fastcompany.com/"
-        },
-        {
-          "title": "AI labs sitting on ‘ bombshell ’ revelations that could... | The Guardian",
-          "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
-        },
-        {
-          "title": "Computer Scientist Says AI Labs Likely Hold Encryption ' Bombshells '",
-          "url": "https://www.sofx.com/computer-scientist-says-ai-labs-likely-hold-encryption-bombshells/"
-        },
-        {
-          "title": "OpenAI and Anthropic’s Unconfirmed RSA “ Bombshell ” - YouTube",
-          "url": "https://www.youtube.com/watch?v=8atIoX5v9no"
-        }
-      ]
-    },
-    {
-      "id": "hackernews:story:50723105",
-      "source_type": "hackernews",
-      "category": null,
-      "feed_name": null,
-      "subreddit": null,
-      "channel": null,
-      "screen_name": null,
-      "author": "8organicbits",
-      "url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
-      "published_at": "2026-12-02T00:08:29+00:00",
-      "score": 7.0,
-      "tags": [
-        "ISP routers",
-        "firmware analysis",
-        "home networking",
-        "network security",
-        "router credentials"
-      ],
-      "title": {
-        "zh": "寻找 ISP 路由器凭据的技术指南",
-        "en": "Guide to finding ISP router credentials prompts router-ownership workarounds"
-      },
-      "summary": {
-        "zh": "《Finding your ISP router's credentials》是一篇面向需要接管或替换运营商路由器的读者的技术指南，主题是从 ISP 提供的设备中寻找登录凭据。由于可见材料没有文章正文，无法核实其具体步骤、适用机型或成功率；可以确认的是，文章以 ISP 路由器凭据为主题，并在 Hacker News 上引发了相关讨论。讨论主要集中在自备路由器、ONT stick 和固件提取等替代路径，而非对文章步骤的逐步复现。",
-        "en": "A technical guide at xetera.dev explains how to find the credentials for an ISP-supplied router, aimed at readers who want administrative access to their home gateway. It is a practical walkthrough rather than a product or policy change. The supplied material does not include the article body, so the specific models, extraction methods, and success conditions it covers cannot be verified here."
-      },
-      "references": [
-        {
-          "title": "How to find your ISP username and password (PPPoE) | Xetera",
-          "url": "https://xetera.dev/article/finding-your-isp-routers-credentials"
-        },
-        {
-          "title": "Finding your ISP router's credentials - daily.dev",
-          "url": "https://daily.dev/posts/finding-your-isp-router-s-credentials-jf8xsdmgf"
-        }
-      ]
-    },
-    {
-      "id": "hackernews:story:50724017",
-      "source_type": "hackernews",
-      "category": null,
-      "feed_name": null,
-      "subreddit": null,
-      "channel": null,
-      "screen_name": null,
-      "author": "gmays",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "published_at": "2026-12-02T01:56:11+00:00",
-      "score": 7.0,
-      "tags": [
-        "AI illustration",
-        "code generation",
-        "LLMs",
-        "design tools",
-        "SVG"
-      ],
-      "title": {
-        "zh": "Simon Willison 论代码生成插图的实用优势",
-        "en": "Code-driven AI illustrations can be more useful than image-model outputs"
-      },
-      "summary": {
-        "zh": "Simon Willison 在博客文章中提出，让大语言模型用代码生成插图，比依赖文生图模型更实用，面向需要可编辑视觉设计资产的 AI 与软件从业者。他将这一判断与 Anthropic 的选择联系起来：尽管 OpenAI 的 ChatGPT Images 和 Gemini 的 Nano Banana 已获成功，Anthropic 仍未提供文生图模型；他称常规 Claude 已足以从代码生成商业客户所需的视觉设计资产。争论随之转向输出质量：代码结果可编辑，但是否好到能直接用于 T 恤等成品，仍存疑。",
-        "en": "Simon Willison's blog post argues that having an LLM write illustrations as code can be more useful than generating them with a text-to-image model, because the resulting asset is editable. He points to Anthropic's lack of a text-to-image model and argues that Claude's code-generated visual design assets are good enough for business customers, despite image-model successes from OpenAI and Gemini. The post is an argument rather than a product announcement, and commenters dispute whether the output is actually good."
-      },
-      "references": [
-        {
-          "title": "How to Generate Images in Claude (2026 Guide) - recraft.ai",
-          "url": "https://www.recraft.ai/blog/how-to-generate-images-in-claude"
-        },
-        {
-          "title": "GitHub - guinacio/claude-image-gen: AI-powered image ...",
-          "url": "https://github.com/guinacio/claude-image-gen"
-        }
-      ]
-    },
-    {
-      "id": "telegram:zaihuapd:45509",
-      "source_type": "telegram",
-      "category": null,
-      "feed_name": null,
-      "subreddit": null,
-      "channel": "zaihuapd",
-      "screen_name": null,
-      "author": "zaihuapd",
-      "url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html",
-      "published_at": "2026-12-02T07:30:37+00:00",
-      "score": 7.0,
-      "tags": [
-        "Microsoft Outlook",
-        "service outage",
-        "cloud reliability",
-        "Microsoft 365",
-        "business impact"
-      ],
-      "title": {
-        "zh": "微软称 11 月 Outlook 近一天中断或拖累营收增速",
-        "en": "Microsoft says November Outlook outage may cut M365 revenue growth"
-      },
-      "summary": {
-        "zh": "微软商业业务 CEO 阿尔托夫 12 月 1 日表示，11 月 Outlook 服务中断近一天，预计使 Microsoft 365 商业云业务营收同比增速减少 1 至 2 个百分点；他称欧洲和亚洲用户受影响更重，微软将按服务级别协议承担相应代价。CNBC 据此报道，损失可能接近 5 亿美元，并称微软股价当日下跌 2%。上述营收影响是微软的预估，5 亿美元数字来自 CNBC 的估算，源内容未披露故障根因、确切受影响用户数或赔付金额。",
-        "en": "Microsoft said on December 1 that a nearly day-long Outlook outage in November is expected to reduce year-over-year revenue growth for its Microsoft 365 commercial cloud business by 1 to 2 percentage points. The company said users in Europe and Asia were affected more heavily and that it will bear costs under its service-level agreements. CNBC estimated the revenue impact at nearly $500 million, and Microsoft shares fell 2% that day; the $500 million figure is CNBC's estimate, not a Microsoft-disclosed loss."
-      },
-      "references": [
-        {
-          "title": "Microsoft Outlook Outage Could Cost Nearly $500 Million: What ...",
-          "url": "https://gadgetsnow.indiatimes.com/tech-news/microsoft-outlook-outage-could-cost-nearly-500-million-what-went-wrong/articleshow/136371344.cms"
-        }
-      ]
-    },
-    {
-      "id": "telegram:zaihuapd:45512",
-      "source_type": "telegram",
-      "category": null,
-      "feed_name": null,
-      "subreddit": null,
-      "channel": "zaihuapd",
-      "screen_name": null,
-      "author": "zaihuapd",
-      "url": "https://www.ithome.com/1/035/627.htm",
-      "published_at": "2026-12-02T10:40:09+00:00",
-      "score": 7.0,
-      "tags": [
-        "激光通信",
-        "卫星通信",
-        "6G",
-        "空天信息",
-        "高速无线传输"
-      ],
-      "title": {
-        "zh": "中科院空天院完成1 Tbps激光通信实验",
-        "en": "CAS institute claims domestic 1 Tbps laser downlink record"
-      },
-      "summary": {
-        "zh": "中国科学院空天信息创新研究院联合多家单位，在中国遥感卫星地面站密云站完成超高速率激光通信实验，称最高下行速率达到1 Tbps，并刷新国内激光通信速率纪录。实验在大气湍流较强的条件下进行，实现小时级稳定零误码通信，传输效率保持在95%以上。研究团队表示，该方案可为遥感卫星和6G卫星网络提供Tbps级高速通信技术方案；上述速率和纪录均为团队公布的结果，尚缺独立验证。",
-        "en": "The Chinese Academy of Sciences' Aerospace Information Research Institute, working with partner organizations, conducted a laser communications experiment at the Miyun station of China's remote-sensing satellite ground station and reported a peak downlink of 1 Tbps, which it calls a domestic speed record. The institute says the link maintained hour-level zero-error transmission, with efficiency above 95%, under relatively strong atmospheric turbulence. It presents the approach as a Tbps-class communications option for remote-sensing satellites and 6G satellite networks; the report did not include independent verification or detailed link-distance, modulation, or link-budget information."
-      },
-      "references": [
-        {
-          "title": "面向 6G 卫星网络，我国完成 Tbps ...",
-          "url": "https://www.ithome.com/1/035/627.htm"
-        }
-      ]
-    },
-    {
-      "id": "twitter:tweet:2127922309256388620",
-      "source_type": "twitter",
-      "category": null,
-      "feed_name": null,
-      "subreddit": null,
-      "channel": null,
-      "screen_name": "OpenAI",
-      "author": "OpenAI",
-      "url": "https://twitter.com/OpenAI/status/tweet-2127922309256388620",
-      "published_at": "2026-12-02T00:26:28+00:00",
-      "score": 7.0,
-      "tags": [
-        "OpenAI",
-        "AI cybersecurity",
-        "AWS partnership",
-        "model release",
-        "Amazon Bedrock"
-      ],
-      "title": {
-        "zh": "OpenAI 宣布 GPT-6.2 Cyber 并设 2500 万美元 AWS 信贷",
-        "en": "OpenAI announces GPT-6.2 Cyber and $25M AWS cyber credits"
-      },
-      "summary": {
-        "zh": "OpenAI 宣布推出面向网络安全的 GPT-6.2 Cyber，称其具备前所未有的网络安全能力并提高 token 使用效率，但未公布基准测试或技术细节。OpenAI 表示将为关键服务行业的网络用例提供最高 2500 万美元 AWS 抵扣额度，并通过联合前置部署工程团队直接支持客户。符合条件的客户可通过 OpenAI API、Codex 和 Amazon Bedrock 早期访问该模型；在 Bedrock 上，这建立在部分 AWS 客户已可使用的 GPT-6 Cyber（Daybreak Red）以及 GPT-6 Sol 和 GPT-6 Luna（Daybreak Blue）之上。",
-        "en": "OpenAI announced GPT-6.2 Cyber, a cybersecurity-focused model it says has “unprecedented” security capabilities and more efficient token use, but the post includes no benchmarks, model card, or independent verification. Eligible customers will get early access through the OpenAI API, Codex, and Amazon Bedrock, where it builds on existing access to GPT-6 Cyber through Daybreak Red and GPT-6 Sol and GPT-6 Luna through Daybreak Blue. OpenAI is also funding up to $25 million in AWS credits for cyber use cases in essential-services sectors and offering joint forward-deployed engineering with AWS."
+        "zh": "伯克希尔·哈撒韦宣布，沃伦·巴菲特于周二去世，享年96岁。他在执掌公司的六十年里实现了近20%的复合年回报率，几乎是标普500指数的两倍。",
+        "en": "Warren Buffett, Berkshire Hathaway’s former chairman and CEO, died Tuesday at age 96, the company announced. He amassed a personal fortune of about $160 billion and led Berkshire to a nearly 20% compounded annual return over six decades, almost double the S&P 500."
       },
       "references": []
     },
@@ -566,90 +643,147 @@
       "score": 7.0,
       "tags": [
         "China export controls",
-        "humanoid robots",
-        "technology policy",
-        "supply chains",
-        "robotics industry"
+        "Humanoid robots",
+        "Robotics industry",
+        "Trade policy",
+        "National security"
       ],
       "title": {
-        "zh": "中国将对人形机器人及配套技术实施出口许可管理",
-        "en": "China to Require Export Licenses for Large Humanoid Robots"
+        "zh": "中国将对大型人形机器人及相关技术实施出口许可",
+        "en": "China to require licenses for large humanoid robot exports"
       },
       "summary": {
-        "zh": "中国商务部和海关总署宣布，从12月29日起，对带电池重量至少80公斤（约177磅）、或不带电池至少65公斤，并且靠腿或轮子移动的人形机器人，以及相关软件和技术实行出口许可管理；官方给出的理由是相关物项可能被其他国家用于民用和军事用途，构成国家安全关切。企业出口清单内的机器人须向商务部申请许可证；有分析人士指出，这不是全面禁令，合规申请仍会获批。",
-        "en": "China's Commerce Ministry and Customs Agency said that, starting Dec. 29, exports of humanoid robots weighing at least 80 kilograms with a battery (or 65 kilograms without one) — plus related software, data-training systems and certain joints — will require a license, citing national security and dual-use risks. Robots able to operate at 131°F or above, at or below −22°F, or above specified speeds are also covered; Counterpoint Research analyst Shaochen Wang said the measure is not a blanket ban and compliant applications will continue to be approved, though compliance costs and supply-chain diversification may rise."
+        "zh": "中国商务部和海关总署宣布，计划自12月29日起对大型人形机器人及相关技术实施出口许可管理，理由是国家安全；受管机型包括带电池重量至少80公斤、或不带电池至少65公斤的机器人。",
+        "en": "China said it will require export licenses from Dec. 29 for legged or wheeled humanoid robots weighing at least 80 kg with a battery or 65 kg without, plus certain related software and technology, citing national security."
+      },
+      "references": []
+    },
+    {
+      "id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=10000664:517ba79592f8a299",
+      "source_type": "rss",
+      "category": "finance",
+      "feed_name": "CNBC Finance",
+      "subreddit": null,
+      "channel": null,
+      "screen_name": null,
+      "author": "CNBC Finance",
+      "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+      "published_at": "2026-12-02T13:21:54+00:00",
+      "score": 7.0,
+      "tags": [
+        "Nvidia",
+        "U.S.-China tech competition",
+        "AI talent",
+        "executive leadership",
+        "semiconductors"
+      ],
+      "title": {
+        "zh": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
+        "en": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips"
+      },
+      "summary": {
+        "zh": "Jensen Huang's reported departure from and return to Nvidia is framed as evidence that the U.S.-China AI competition extends beyond chips into engineering talent.",
+        "en": "Jensen Huang's reported departure from and return to Nvidia is framed as evidence that the U.S.-China AI competition extends beyond chips into engineering talent."
+      },
+      "references": []
+    },
+    {
+      "id": "telegram:zaihuapd:45536",
+      "source_type": "telegram",
+      "category": null,
+      "feed_name": null,
+      "subreddit": null,
+      "channel": "zaihuapd",
+      "screen_name": null,
+      "author": "zaihuapd",
+      "url": "https://news.qq.com/rain/a/20261203A080HT00",
+      "published_at": "2026-12-03T08:05:00+00:00",
+      "score": 7.0,
+      "tags": [
+        "China tax reporting",
+        "second-hand platforms",
+        "individual income tax",
+        "platform economy regulation",
+        "tax compliance"
+      ],
+      "title": {
+        "zh": "二手平台向税务部门报送卖家收入，律师称报送不等于纳税",
+        "en": "Second-hand platforms report seller income to tax authorities"
+      },
+      "summary": {
+        "zh": "12月1日，多位网友称在个人所得税App中查到闲鱼、千岛等二手平台报送的销售货物收入，有网友晒出1至9月合计3980.37元。平台依据2025年6月《互联网平台企业涉税信息报送规定》和税务总局2025年第15号公告按季度报送，律师表示报送是税收征管的基础，并不新设实体纳税义务，是否纳税仍按交易实际性质判断。",
+        "en": "Second-hand platforms including Xianyu and Qiandao have reported sellers' sales income to Chinese tax authorities on a quarterly basis under a June 2025 platform-information rule and a 2025 State Taxation Administration announcement. A lawyer said the reporting is a tax-collection baseline and does not by itself create a tax liability, while one user cited 3,980.37 yuan in reported income for January to September and worried about being taxed on used-item sales."
       },
       "references": [
         {
-          "title": "China restricts exports of humanoid robots — and underlying tech",
-          "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+          "title": "boyukuaiji.com/news/detail/1959.html",
+          "url": "https://www.boyukuaiji.com/news/detail/1959.html"
         },
         {
-          "title": "China Imposes Export Controls on Robot Dogs and Humanoid ...",
-          "url": "https://clashreport.com/world/articles/china-export-controls-robot-dogs-humanoids-pai635u3i3n"
-        }
-      ]
-    },
-    {
-      "id": "telegram:zaihuapd:45510",
-      "source_type": "telegram",
-      "category": null,
-      "feed_name": null,
-      "subreddit": null,
-      "channel": "zaihuapd",
-      "screen_name": null,
-      "author": "zaihuapd",
-      "url": "https://m.thepaper.cn/newsDetail_forward_34606751",
-      "published_at": "2026-12-02T08:04:41+00:00",
-      "score": 7.0,
-      "tags": [
-        "上海",
-        "入境旅游",
-        "免签政策",
-        "旅游经济",
-        "消费"
-      ],
-      "title": {
-        "zh": "上海年度入境游客首次突破1000万人次",
-        "en": "Shanghai annual inbound visitors top 10 million for first time"
-      },
-      "summary": {
-        "zh": "12月2日，一名德国旅客乘CA936航班抵达浦东国际机场，成为上海今年第1000万名入境游客，这是上海年度入境游客首次突破千万人次，提前实现原定2030年达到的年度1000万人次以上规划目标。上海市文化和旅游局数据显示，受免签政策带动，今年以来全市入境游客同比增长26.9%。",
-        "en": "Shanghai’s annual inbound visitors passed 10 million for the first time, with the 10 millionth arriving on Dec. 2, reaching the city’s 2030 target early, the Shanghai Municipal Administration of Culture and Tourism said; it attributed a 26.9% year-on-year increase this year partly to visa-free policies."
-      },
-      "references": [
+          "title": "【李老师不 是 你老师】官方电报 – Telegram",
+          "url": "https://t.me/lilaoshibushinilaoshi/64048"
+        },
         {
-          "title": "“China Travel”今夏热 度 持续 上 海 迎来暑期 入 境 游 热潮-新华网",
-          "url": "https://www.news.cn/photo/20250722/1cbf86e64bb2435da040fdf92bb82600/c.html"
+          "title": "个 人 卖 二 手 要 交 税 吗_2026免 税 口径_中企昌财 税",
+          "url": "https://www.bangni100.com/blog/geren-mai-ershou-yao-jiaoshui-ma/"
         }
       ]
     },
     {
-      "id": "telegram:zaihuapd:45515",
-      "source_type": "telegram",
-      "category": null,
-      "feed_name": null,
+      "id": "rss:vllm.ai_blog_rss.xml:2fb1ea62e4cbb39e",
+      "source_type": "rss",
+      "category": "llm-inference",
+      "feed_name": "vLLM Blog",
       "subreddit": null,
-      "channel": "zaihuapd",
+      "channel": null,
       "screen_name": null,
-      "author": "zaihuapd",
-      "url": "https://finance.yahoo.com/economy/articles/us-population-poised-historic-decline-110000703.html",
-      "published_at": "2026-12-02T11:59:19+00:00",
+      "author": "Inferact and Amazon Frontier Model Research",
+      "url": "https://vllm.ai/blog/2026-12-01-amazon-ergo",
+      "published_at": "2026-12-01T00:00:00+00:00",
       "score": 7.0,
       "tags": [
-        "US demographics",
-        "immigration policy",
-        "GDP growth",
-        "economic forecast",
-        "population decline"
+        "LLM inference serving",
+        "Mixture-of-Experts",
+        "KV cache quantization",
+        "speculative decoding",
+        "vLLM"
       ],
       "title": {
-        "zh": "智库预计美国2026年人口或首次出现年度下降",
-        "en": "US Population Projected to Decline in 2026 for First Time Since 1790"
+        "zh": "Amazon Ergo 在 vLLM 的 Day-0 支持",
+        "en": "Amazon Ergo on vLLM: Day-0 MoE Serving Engineering"
       },
       "summary": {
-        "zh": "美国企业研究所和布鲁金斯学会预测，受特朗普政府收紧移民政策影响，美国总人口可能在2026年出现自1790年有统计以来的首次年度下降，预计全年移民净流出61.5万人，超过同期人口自然增量。两家智库估计，与每年净流入约100万人的基准相比，移民减少可能拉低2026年美国GDP增速0.16至0.21个百分点。",
-        "en": "Two think tanks project that tighter immigration policy will cause the first annual decline in the U.S. population since 1790 in 2026, with net migration outflow of 615,000 exceeding natural population increase. They estimate the reduced immigration would lower 2026 GDP growth by 0.16 to 0.21 percentage points compared with a baseline of about 1 million net arrivals a year."
+        "zh": "A technically detailed vLLM day-0 launch post for Amazon Ergo that conveys real MoE-serving engineering choices and measured speedups, but remains a self-reported vendor announcement with limited methodology and modest transferability.",
+        "en": "A technically detailed vLLM day-0 launch post for Amazon Ergo that conveys real MoE-serving engineering choices and measured speedups, but remains a self-reported vendor announcement with limited methodology and modest transferability."
+      },
+      "references": []
+    },
+    {
+      "id": "rss:vllm.ai_blog_rss.xml:7614136c26e5a116",
+      "source_type": "rss",
+      "category": "llm-inference",
+      "feed_name": "vLLM Blog",
+      "subreddit": null,
+      "channel": null,
+      "screen_name": null,
+      "author": "Helen Zhao and Zixi Qi",
+      "url": "https://vllm.ai/blog/2026-12-01-inferact-redhat-speculative-decoding",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "score": 6.0,
+      "tags": [
+        "speculative decoding",
+        "vLLM",
+        "KV cache",
+        "LLM inference",
+        "draft models"
+      ],
+      "title": {
+        "zh": "vLLM 解耦推测解码草稿模型的 KV 缓存",
+        "en": "Inferact and Red Hat decouple draft KV caches in vLLM"
+      },
+      "summary": {
+        "zh": "A release-oriented post that usefully explains how vLLM decoupled draft-model KV cache management from target-model architecture, but surrounds that insight with lightly evidenced vendor benchmark claims.",
+        "en": "A release-oriented post that usefully explains how vLLM decoupled draft-model KV cache management from target-model architecture, but surrounds that insight with lightly evidenced vendor benchmark claims."
       },
       "references": []
     },
@@ -666,19 +800,48 @@
       "published_at": "2026-12-01T00:00:00+00:00",
       "score": 6.0,
       "tags": [
-        "LLM collaboration",
-        "AI-assisted coding",
+        "LLM-assisted coding",
+        "human-AI collaboration",
+        "AI trust and oversight",
         "AI writing",
-        "developer judgment",
-        "AI trust"
+        "software engineering judgment"
       ],
       "title": {
-        "zh": "善用 AI 需要敢于不同意",
-        "en": "Effective AI Use Requires a Disagreeable Ego"
+        "zh": "用好 AI，必须敢于唱反调",
+        "en": "To Use AI Well, You Have to Disagree"
       },
       "summary": {
-        "zh": "Argues that effective LLM use depends less on intelligence than on maintaining an independent, disagreeable ego and rejecting most AI suggestions despite their apparent authority.",
-        "en": "Argues that effective LLM use depends less on intelligence than on maintaining an independent, disagreeable ego and rejecting most AI suggestions despite their apparent authority."
+        "zh": "The article argues that effective LLM use requires ego and deliberate disagreement, balancing delegation with independent judgment, illustrated through coding and writing examples.",
+        "en": "The article argues that effective LLM use requires ego and deliberate disagreement, balancing delegation with independent judgment, illustrated through coding and writing examples."
+      },
+      "references": []
+    },
+    {
+      "id": "rss:vllm.ai_blog_rss.xml:b11a99ac0b2b8bda",
+      "source_type": "rss",
+      "category": "llm-inference",
+      "feed_name": "vLLM Blog",
+      "subreddit": null,
+      "channel": null,
+      "screen_name": null,
+      "author": "vLLM Semantic Router Team",
+      "url": "https://vllm.ai/blog/2026-12-02-v0.5-vllm-sr-ariadne-release",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "score": 4.0,
+      "tags": [
+        "LLM routing",
+        "AI gateways",
+        "coding agents",
+        "observability",
+        "vLLM"
+      ],
+      "title": {
+        "zh": "vLLM 语义路由 v0.5 Ariadne 发布",
+        "en": "vLLM Semantic Router v0.5 Ariadne Release Notes"
+      },
+      "summary": {
+        "zh": "A promotional release-notes post for vLLM Semantic Router v0.5 that lists many new features and migration details but offers limited technical depth or evidence.",
+        "en": "A promotional release-notes post for vLLM Semantic Router v0.5 that lists many new features and migration details but offers limited technical depth or evidence."
       },
       "references": []
     }
