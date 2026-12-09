@@ -1,9 +1,38 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T08:06:02.988297+00:00",
-  "total_fetched": 60,
-  "item_count": 20,
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T07:30:41.916547+00:00",
+  "total_fetched": 80,
+  "item_count": 19,
   "items": [
+    {
+      "id": "rss:vllm.ai_blog_rss.xml:b324e2c6100a62e0",
+      "source_type": "rss",
+      "category": "llm-inference",
+      "feed_name": "vLLM Blog",
+      "subreddit": null,
+      "channel": null,
+      "screen_name": null,
+      "author": "Yunyang Deng, Desen Sun, Yongxing Ren, Fuyin Wang",
+      "url": "https://vllm.ai/blog/2026-12-07-mixfusion",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "score": 9.0,
+      "tags": [
+        "diffusion serving",
+        "mixed-resolution batching",
+        "vLLM-Omni",
+        "CUDA profiling",
+        "performance tradeoffs"
+      ],
+      "title": {
+        "zh": "MixFusion：混合分辨率扩散批处理",
+        "en": "MixFusion: Mixed-Resolution Batching for Diffusion Serving"
+      },
+      "summary": {
+        "zh": "A detailed engineering report on MixFusion's mixed-resolution batching for diffusion serving, with concrete measurements and honest tradeoffs.",
+        "en": "A detailed engineering report on MixFusion's mixed-resolution batching for diffusion serving, with concrete measurements and honest tradeoffs."
+      },
+      "references": []
+    },
     {
       "id": "rss:vllm.ai_blog_rss.xml:acaf7f17f3ed1766",
       "source_type": "rss",
@@ -18,23 +47,152 @@
       "score": 9.0,
       "tags": [
         "vLLM",
-        "CUDA checkpointing",
         "GPU memory management",
+        "CUDA checkpointing",
         "colocated RL",
-        "NUMA memory policy"
+        "NUMA/pinned memory"
       ],
       "title": {
-        "zh": "vLLM睡眠显存降至3 MiB",
-        "en": "vLLM Sleep Cuts Asleep GPU Memory to 3 MiB"
+        "zh": "vLLM 休眠显存占用降至 3 MiB",
+        "en": "vLLM Sleep Leaves Just 3 MiB for the Trainer"
       },
       "summary": {
-        "zh": "A technically deep field report on shrinking vLLM's asleep GPU memory to nearly zero for colocated RL, with concrete mechanisms, measurements, and limitations.",
-        "en": "A technically deep field report on shrinking vLLM's asleep GPU memory to nearly zero for colocated RL, with concrete mechanisms, measurements, and limitations."
+        "zh": "vLLM describes how colocated RL training can reclaim nearly all GPU memory during sleep by reducing vLLM's asleep footprint from 16,730 MiB to 3 MiB, with measured sleep/wake costs and checkpointing tradeoffs.",
+        "en": "vLLM describes how colocated RL training can reclaim nearly all GPU memory during sleep by reducing vLLM's asleep footprint from 16,730 MiB to 3 MiB, with measured sleep/wake costs and checkpointing tradeoffs."
       },
       "references": []
     },
     {
-      "id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=10000664:514a7ff2561ff893",
+      "id": "github:release:473604175",
+      "source_type": "github",
+      "category": null,
+      "feed_name": null,
+      "subreddit": null,
+      "channel": null,
+      "screen_name": null,
+      "author": "khluu",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+      "published_at": "2026-12-08T11:07:57+00:00",
+      "score": 8.0,
+      "tags": [
+        "vLLM",
+        "LLM inference",
+        "open source",
+        "model support",
+        "hardware acceleration"
+      ],
+      "title": {
+        "zh": "vLLM v0.35.0 发布：默认工具链升级并扩展模型支持",
+        "en": "vLLM v0.35.0 adds models, Python 3.14, CUDA 13.2"
+      },
+      "summary": {
+        "zh": "vLLM v0.35.0 已发布，包含 1709 个提交、571 名贡献者（其中 193 名新贡献者），新增 Kimi K3.1 Pro、腾讯 HY4/HY4 Flash、Thinking Machines Inkling 2 Small/Mini 等模型支持。该版本将所有发布 Docker 镜像的默认 Python 从 3.12 升至 3.14，默认 CUDA 构建从 13.0 升至 13.2.1（含 FlashInfer 0.7.6.post1），ROCm 镜像与 wheel 升至 ROCm 10.1（含 AITER v0.1.30.post2、MORI v1.2.4）。发布说明称，GLM-5.3-Flash 在 GB300 上默认启用 latency_specialized 带来 +27.0% 端到端吞吐，MiniMax-M3.1-Flash 在 GB300 上专用解码在并发 1 时快 32-33%。同时存在破坏性变更：移除 Mamba1 模型与内核、lm-format-enforcer 结构化输出后端，以及 DBRX、TeleChat2/3 等模型；embedding/lm_head LoRA 改为需显式启用，旧 grpc_server、api_server、run_batch 和 TorchAO 量化后端计划在 v0.37.0 移除。",
+        "en": "vLLM v0.35.0, built from 1,709 commits by 571 contributors, adds model support including Kimi K3.1 Pro on NVIDIA Blackwell and AMD MI355X, Tencent HY4 and HY4 Flash, Thinking Machines Inkling 2 Small and Mini, and NVIDIA Nemotron Shortcut. All release Docker images now default to Python 3.14; the default CUDA build moves to CUDA 13.2.1 with FlashInfer 0.7.6.post1, and ROCm images and wheels move to ROCm 10.1. Breaking changes include removal of Mamba1 models and kernels, the lm-format-enforcer structured-output backend, several CLI flags, and model architectures such as DBRX and TeleChat2/3; embedding/lm_head LoRA is now opt-in. The release notes report performance gains, including 27.0% end-to-end throughput for GLM-5.3-Flash on GB300 with latency_specialized enabled by default."
+      },
+      "references": []
+    },
+    {
+      "id": "hackernews:story:50807594",
+      "source_type": "hackernews",
+      "category": null,
+      "feed_name": null,
+      "subreddit": null,
+      "channel": null,
+      "screen_name": null,
+      "author": "Arqu",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "published_at": "2026-12-08T12:57:15+00:00",
+      "score": 8.0,
+      "tags": [
+        "security",
+        "supply-chain",
+        "HashiCorp",
+        "CI/CD",
+        "incident-response"
+      ],
+      "title": {
+        "zh": "HashiCorp 就 CI 系统发布安全通告",
+        "en": "HashiCorp Publishes CI Security Update; Scope and Impact Unclear"
+      },
+      "summary": {
+        "zh": "HashiCorp 就其 CI 系统发布安全通告，面向使用其 CI 流程及发布产物的用户和下游项目。现有信息尚不足以确认受影响产品、版本，以及是否已有修复或缓解措施。评论者链接了一篇关于 HashiCorp 发布密钥被盗的 Aikido 博客文章，另有企业称遭遇同一攻击者并共享了入侵指标；这些目前均属社区报告，不能视作已确认事实。",
+        "en": "HashiCorp published a security update concerning its CI systems, but the advisory material provided here does not identify affected products, versions, remediation steps, or a timeline. Commenters linked an external report alleging stolen HashiCorp release keys and shared attacker indicators, leaving the scope and any supply-chain impact unconfirmed."
+      },
+      "references": [
+        {
+          "title": "HCSEC - 2026 - 64 - Security Update Regarding HashiCorp CI ...",
+          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-8-2026/78844"
+        },
+        {
+          "title": "HashiCorp CI Breach Exposes Release Signing Keys for Terraform...",
+          "url": "https://shiftdelete.net/en/hashicorp-ci-breach-release-signing-keys-terraform-vault"
+        },
+        {
+          "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
+          "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"
+        },
+        {
+          "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
+          "url": "/go/v1/Afl6UZFJrhFAaxkDAAH9rHxKua3cs23onC-Acz72gAXuHf3wh9hi2tUY9_vZuu8d71PCxBY3-5d2KacgL0IOOkYDLum8HmzEMxiEmClm_JnI3iu_pFm8VATI1_rOEn35-zUaGMf_hdLKZTzK4K2sLS3IkcNcBvh2GVpEx9QJqCBMEKX12rr_6yusIHiAdLDaqLRRbWNfGeVUSjWRrvYb7dTCg8x8-0FqVQ9XsPfFiaE2LywfTaySssMI"
+        },
+        {
+          "title": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
+          "url": "/go/v1/Afl6UZFJrhFAaxkDAAH9rHxKua3cs23onC-Acz72geb3DHH7nijYbO2yOiiyB8TrrKe-5UAgmPFVL2MoeJu2EOQRk8NFZzexuLUImeOQG0QhqxdXoN8iX59b8faAXNNUZH4iDMG0NMFKd1SRFQuekBpuCj9Lka9MIteJ_Df8XvkiBXlv0meoc5a3EKKb_5l447bEIFmb-QqlY62lAgy7jxJhjH7-INan0P2uaQ4uHnhxmdiYOAhEbq2in4ojymjx0-3IEgNE3P6340b9vuefAQL7aB66vq1l-hakDEABzdMZQhUBt7pUjg0"
+        },
+        {
+          "title": "HashiCorp GitHub Breach 2026: CI/CD Supply-Chain Attack Exposes Release-Signing Keys",
+          "url": "/go/v1/Afl6UZFJrhFAaxkDAAH9rHxKua3cs23onC-Acz72guf3PkJGCG1qFPsTnYZqn8PJmQ5z19yy81M9GftrN7_Jn9xc3RgjwirR36G5eYnpKU2LkVJxMHEOsT4x9qHggFZ7JcS02IDev3mo0_-YxzsQcleyPthekAjBA2ktsiE_2vLKaO_nplNL5btA5cX2Ppzuc5KYzoxCcPVjCwt0XJE1F8yiBeeVoH-Yh9cFRk1vKf0GN2kEPSxWUOa8M7gFYrpDboP25MhGbTR_5-MTfOdm1EuKNAt0ib95uQO-Bg"
+        }
+      ]
+    },
+    {
+      "id": "rss:aihot.news_feed_daily.xml:e977ae4d2e78ab3d",
+      "source_type": "rss",
+      "category": "aihot",
+      "feed_name": "AIHOT 日报",
+      "subreddit": null,
+      "channel": null,
+      "screen_name": null,
+      "author": "noreply@aihot.news (AIHOT)",
+      "url": "https://aihot.news/daily/2026-12-07",
+      "published_at": "2026-12-07T00:00:11+00:00",
+      "score": 8.0,
+      "tags": [
+        "AI 数学",
+        "黎曼猜想",
+        "形式化验证",
+        "Anthropic",
+        "研究新闻"
+      ],
+      "title": {
+        "zh": "Clay 认可黎曼猜想证明，暂不颁发千禧年奖",
+        "en": "Clay Institute Calls Anthropic Mathematician's Formally Verified Riemann Proof Historic, Withholds $1M Prize"
+      },
+      "summary": {
+        "zh": "据 AIHOT 2026-12-07 日报，Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明具有巨大历史意义，但不会仅凭形式化验证颁发 100 万美元千禧年大奖。Clay 表示，还需数学家真正理解该证明并使其获得广泛接受。该日报仅提供摘要，未给出证明细节、原始论文来源或独立验证结果。",
+        "en": "AIHOT's December 7 digest reported that the Clay Mathematics Institute described Anthropic mathematician Levent Alpöge's formally verified proof of the Riemann hypothesis as a historically significant moment, but said it will not award the $1 million Millennium Prize yet. The institute's stated condition is that formal verification alone is insufficient: mathematicians must genuinely understand the proof and broadly accept it. The digest provides no proof details, original source, or independent verification."
+      },
+      "references": [
+        {
+          "title": "Alpöge 's proof of the Riemann hypothesis - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alpöge's_proof_of_the_Riemann_hypothesis"
+        },
+        {
+          "title": "Unverified AI proof of Riemann hypothesis sparks... — Nexus Europa",
+          "url": "https://nexuseuropa.eu/en/story/unverified-ai-proof-of-riemann-hypothesis-sparks-cautious-excitement-in-scientif-27535"
+        },
+        {
+          "title": "Millennium Prize Problems - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Millennium_Prize_Problems"
+        },
+        {
+          "title": "Millennium Prize Problems Update - Clay Mathematics Institute",
+          "url": "https://www.claymath.org/news/millennium-prize-problems-update/"
+        }
+      ]
+    },
+    {
+      "id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml?partnerId=wrss01&id=10000664:cf2cf8ce0b69454c",
       "source_type": "rss",
       "category": "finance",
       "feed_name": "CNBC Finance",
@@ -42,23 +200,23 @@
       "channel": null,
       "screen_name": null,
       "author": "CNBC Finance",
-      "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-      "published_at": "2026-12-05T16:58:33+00:00",
-      "score": 9.0,
+      "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+      "published_at": "2026-12-09T02:19:47+00:00",
+      "score": 8.0,
       "tags": [
-        "US energy policy",
-        "permitting reform",
-        "BAAJA",
-        "electric grid",
-        "critical minerals"
+        "industrial policy",
+        "US-China tech rivalry",
+        "semiconductors",
+        "government subsidies",
+        "AI infrastructure"
       ],
       "title": {
-        "zh": "特朗普签署BAAJA法案，加快能源项目联邦审批",
-        "en": "Trump signs BAAJA permitting overhaul"
+        "zh": "CSIS报告：中国2019—2024年产业政策支出超5万亿美元，为美国五倍多",
+        "en": "CSIS study estimates China outspent U.S. on industrial policy more than fivefold"
       },
       "summary": {
-        "zh": "特朗普本周四签署《两党美国可负担性与就业法案》（BAAJA），这是数十年来美国联邦审批制度范围最大的一次改革，通过简化环境审查、限制政府撤销已发许可、缩短起诉期限来加快能源和基础设施项目建设。白宫预计该法能让普通家庭每年少付178至251美元电费，而研究机构Rhodium Group的估算更保守：到2040年每年减少50至78美元，且见效更慢。",
-        "en": "President Donald Trump signed BAAJA, a sweeping federal permitting law intended to speed energy and infrastructure projects by streamlining environmental reviews, limiting the revocation of issued permits and shortening the window to sue. The White House estimates it will lower average household electricity bills by $178–$251 a year; Rhodium Group projects smaller savings of $50–$78 a year by 2040."
+        "zh": "CNBC报道称，英伟达对华芯片销售之争掩盖了更广泛的美中技术竞争；据战略与国际研究中心（CSIS）估算，2019至2024年中国产业政策支出超过5万亿美元，而美国为9896亿美元。",
+        "en": "A CNBC report, citing a CSIS study, estimates China spent over $5 trillion on industrial policy from 2019 to 2024, more than five times the $989.6 billion estimated for the U.S."
       },
       "references": []
     },
@@ -82,426 +240,244 @@
         "labor market"
       ],
       "title": {
-        "zh": "美联储预计加息25个基点，后续路径更棘手",
-        "en": "Fed Expected to Raise Rates a Quarter Point as Inflation Stays Above Target"
+        "zh": "美联储预计加息25个基点，后续路径争议加大",
+        "en": "Fed Expected to Raise Rates as Next Moves Divide Economists"
       },
       "summary": {
-        "zh": "市场预计美联储将在周三会议结束时加息25个基点，把基准利率区间上调至4%至4.25%；在通胀仍高于2%目标、而11月就业数据走弱之际，后续是否继续加息成为更难的政策选择。",
-        "en": "The Federal Reserve is expected to raise its benchmark interest rate by a quarter point this week, to a range of 4% to 4.25%, a move markets have fully priced, with its preferred inflation gauge at 3.8% in October versus a 2% target."
-      },
-      "references": [
-        {
-          "title": "Kevin Warsh - Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Kevin_Warsh"
-        }
-      ]
-    },
-    {
-      "id": "hackernews:story:50800830",
-      "source_type": "hackernews",
-      "category": null,
-      "feed_name": null,
-      "subreddit": null,
-      "channel": null,
-      "screen_name": null,
-      "author": "talboren",
-      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "published_at": "2026-12-07T21:20:41+00:00",
-      "score": 8.0,
-      "tags": [
-        "Linux kernel",
-        "IPv6",
-        "Netfilter",
-        "firewall bypass",
-        "vulnerability"
-      ],
-      "title": {
-        "zh": "21 年 Linux 内核 Netfilter IPv6 分片漏洞可绕过防火墙",
-        "en": "Reported 21-year-old Linux kernel IPv6 flaw can bypass firewalls"
-      },
-      "summary": {
-        "zh": "安全厂商 ORCA Security 披露一个据称已存在 21 年的 Linux 内核 Netfilter 连接跟踪 IPv6 分片漏洞：构造的 IPv6 分片包可绕过防火墙。该问题涉及 Netfilter 对 IPv6 分片的处理，但现有材料没有给出 CVE 编号、受影响内核版本、修补状态或独立复现结果。对运行相关内核并依赖防火墙隔离管理接口或内网的系统而言，风险在于过滤规则可能被绕过；在更多技术细节公布前，应将其视为待核实的高风险报告。",
-        "en": "A reported 21-year-old flaw in Linux kernel IPv6 fragmentation handling can allow crafted packets to bypass firewalls on systems using Netfilter connection tracking. The report frames it as a long-standing fragmentation-related security bug, but the supplied material does not identify a CVE, affected kernel versions, or exploitation details, leaving patch status and scope unverified."
-      },
-      "references": [
-        {
-          "title": "Linux Kernel CVE-2026-139281: IPv6 Firewall Bypass - Orca Security",
-          "url": "/url?opi=89978449&q=CAESsAEBxCJF1z2HdxoQx2OXZoIjUVof9uZZ8_hSQm0C7CJYD1bUjOQC9-6SjJ-vruxi-mD-5WIqqhlPRNXCxILulUx93NCtiT-j12F9HzA1J0dS2IDVfODoPl9HBIWTCT7U7_7AQC1sB8YVt7m-k2we0fHODc51Lq7Afz_SC0IbvbNTGj_Ji1vpPbSkMCcsGujO4RXSxKYLmqyVo9yGl0ndEw4f1BXGHSrtxgb4OzZPAJvx8g&sa=U&uoh=3&ved=2ahUKEwixooysrMOYAxWmMlkFHYVZBrwQFnoECAkQAg&usg=AOvVaw3As9Tglm_g36SLiI0WRHl_"
-        },
-        {
-          "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls ...",
-          "url": "/url?opi=89978449&q=CAESjQEBxCJF11hQuwXLVPFBv0bd2rPvmoj8nJUncfBTlZIhKfz0Ozb8441AiRRdWqBwEpyXIW6JtDrFx00DNWjM4zZ8g4stUSviVfcGTYvyBPzmzIi9XtVfXTLVtmsLIfx72uWLGf5WGxYZDFp87o5RYN49O8reg_zZh9G1vtrMUieKhLECoI2iHdcKve9lMOc&sa=U&uoh=3&ved=2ahUKEwixooysrMOYAxWmMlkFHYVZBrwQFnoECAwQAg&usg=AOvVaw2f5UGJ8rFEi_sCLY452hOp"
-        },
-        {
-          "title": "CVE-2026-139281: 21-Year Linux Kernel Flaw Bypasses IPv6 Firewall ...",
-          "url": "/url?opi=89978449&q=CAESrQEBxCJF18l1w77t1yjaeMk7NNsHRZXsIyuLxqYG4fRnuoWc07CohY-w7840f6StJK5g63ih4slieB1ESfWAb9gsYh-jtr2h9EWIuXjnoUn6mY0rXSOTONd40d6ZAFGGjPR-KoUuoqmbEkSeq4mbb1ENDtC6buhidwMFggqfaa606KlfZpUtAZGqTntwMK_tyY_XfpNpmXLd7mg8czOJXB5n7NCwU7YCrrPBeuS8rg&sa=U&uoh=3&ved=2ahUKEwixooysrMOYAxWmMlkFHYVZBrwQFnoECAsQAg&usg=AOvVaw1jok-m2uyr4QR_JZym3byn"
-        },
-        {
-          "title": "Linux Kernel Flaw Lets Hackers Bypass Firewalls With IPv6 ...",
-          "url": "https://cybernews.com/security/linux-kernel-netfilter-ipv6-firewall-bypass/"
-        },
-        {
-          "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass ...",
-          "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
-        }
-      ]
-    },
-    {
-      "id": "hackernews:story:50803168",
-      "source_type": "hackernews",
-      "category": null,
-      "feed_name": null,
-      "subreddit": null,
-      "channel": null,
-      "screen_name": null,
-      "author": "mtlynch",
-      "url": "https://mrbruh.com/zoom/",
-      "published_at": "2026-12-08T01:32:55+00:00",
-      "score": 8.0,
-      "tags": [
-        "security",
-        "zero-day",
-        "Zoom",
-        "video codec",
-        "vulnerability research"
-      ],
-      "title": {
-        "zh": "Zoom 自定义视频编解码器零日 RCE 分析",
-        "en": "Write-up details zero-day RCE in Zoom's custom codec"
-      },
-      "summary": {
-        "zh": "一篇技术文章记录了对 Zoom 自定义视频编解码器中零日远程代码执行漏洞的发现过程，面向关注应用安全的研究人员与 Zoom 用户。提供的材料没有给出受影响版本、漏洞编号、利用条件或修复状态，因此尚不能判断实际暴露范围。文章是漏洞研究叙述，不等同于厂商确认或已发布修复。",
-        "en": "A technical write-up describes the discovery of a zero-day remote code execution vulnerability in Zoom's custom video codec. It is a vulnerability research account rather than a vendor advisory, and the supplied material does not establish affected Zoom versions, attack prerequisites, or patch status."
-      },
-      "references": [
-        {
-          "title": "Finding a zero-day RCE in Zoom's custom video codec | MrBruh ...",
-          "url": "https://mrbruh.com/zoom/"
-        },
-        {
-          "title": "International Cyber Digest on X: \"‼️ A researcher says Zoom ...",
-          "url": "https://x.com/IntCyberDigest/status/2129718780716822773"
-        }
-      ]
-    },
-    {
-      "id": "hackernews:story:50793983",
-      "source_type": "hackernews",
-      "category": null,
-      "feed_name": null,
-      "subreddit": null,
-      "channel": null,
-      "screen_name": null,
-      "author": "gaybees",
-      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-      "published_at": "2026-12-07T11:35:17+00:00",
-      "score": 8.0,
-      "tags": [
-        "TeamViewer",
-        "security vulnerability",
-        "remote code execution",
-        "CVSS 10.0",
-        "remote access software"
-      ],
-      "title": {
-        "zh": "TeamViewer 修复 CVSS 10.0 客户端远程代码执行漏洞链",
-        "en": "TeamViewer patches CVSS 10.0 client RCE vulnerability chain"
-      },
-      "summary": {
-        "zh": "TeamViewer 于 12 月 7 日公告修复客户端中可经网络触发的远程代码执行漏洞链，CVSS 3.1 评分为 10.0，桌面版修复版本为 15.84.7。公司称目前没有迹象显示漏洞已被利用，技术细节暂不公布。服务器端已加设防护：未更新设备只接受此前成功连接过的伙伴；无法立即更新的用户被建议先停止相关应用和服务。",
-        "en": "TeamViewer has fixed a critical vulnerability chain in its clients that could allow remote code execution over a network, assigning it a CVSS 3.1 score of 10.0. The desktop fix is version 15.84.7, and TeamViewer says it has no indication the flaw has been exploited; technical details are being withheld for now. As a precaution, TeamViewer added a server-side control so devices running affected versions accept only partners that have successfully connected before, and it advises users who cannot update immediately to stop the relevant applications and services."
+        "zh": "市场预计美联储将在周三结束的议息会议上加息25个基点，把基准利率区间提高至4%—4.25%；但11月就业数据走弱而通胀仍为3.8%，使后续加息更具争议。",
+        "en": "The Federal Reserve is expected to raise its benchmark interest rate by a quarter percentage point this week to a range of 4% to 4.25%, a move markets have fully priced. The next moves are contested: the Fed's preferred inflation gauge was 3.8% in October, above its 2% target, while November payrolls fell by 6,000."
       },
       "references": []
     },
     {
-      "id": "rss:aihot.news_feed_daily.xml:e977ae4d2e78ab3d",
-      "source_type": "rss",
-      "category": "aihot",
-      "feed_name": "AIHOT 日报",
+      "id": "hackernews:story:50818064",
+      "source_type": "hackernews",
+      "category": null,
+      "feed_name": null,
       "subreddit": null,
       "channel": null,
       "screen_name": null,
-      "author": "noreply@aihot.news (AIHOT)",
-      "url": "https://aihot.news/daily/2026-12-07",
-      "published_at": "2026-12-07T00:00:11+00:00",
-      "score": 8.0,
+      "author": "droidjj",
+      "url": "https://github.com/google/anneal",
+      "published_at": "2026-12-09T03:30:24+00:00",
+      "score": 7.0,
       "tags": [
-        "Riemann hypothesis",
         "formal verification",
-        "AI for mathematics",
-        "Anthropic",
-        "science news"
+        "Rust",
+        "Lean 4",
+        "programming languages",
+        "open source"
       ],
       "title": {
-        "zh": "Clay 认可黎曼猜想形式化证明但暂不发百万奖金",
-        "en": "Clay Institute Calls Anthropic Mathematician's Riemann Proof Historic, Withholds Prize"
+        "zh": "Google Anneal：用 Lean 4 验证 Rust 程序的 alpha 工具",
+        "en": "Google's Anneal brings Lean 4 formal verification to Rust in alpha"
       },
       "summary": {
-        "zh": "据 AIHOT 日报，Clay 数学研究所将 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明称为具有巨大历史意义的成果，但暂不发放 100 万美元千禧年大奖。该机构表示，形式化验证本身不足以满足获奖条件，证明还须被数学家真正理解并获广泛接受。上述消息来自聚合摘要，日报未提供原始论文或独立确认，证明的技术细节与评审进展仍不明确。",
-        "en": "AIHOT reports that the Clay Mathematics Institute described an Anthropic mathematician's formally verified Riemann hypothesis proof as historically significant. The institute nonetheless withheld the $1 million Millennium Prize, saying formal verification alone is insufficient: mathematicians must genuinely understand the proof and it must gain broad acceptance. The digest names Levent Alpöge as the mathematician but provides no primary paper, technical detail, or independent confirmation."
+        "zh": "Google 在 GitHub 上发布了 Anneal，这是一个用 Lean 4 对 Rust 程序进行形式化验证的 alpha 项目。当前规范写在 Lean 模块中，与 Rust 代码分离；项目还附带 tools/anneal-spec/，这是一个被标注为不受信任的 Rust 语法转换工具，而内联 Rust 规范语法仍被列为路线图工作。对开发者而言，这提供了可试用的 Lean 4 验证流程，但规范编写方式和工具信任边界尚未定型，目前仍是 alpha 级工具。",
+        "en": "Google has released Anneal, an alpha tool for formally verifying Rust programs in Lean 4. In this alpha, specifications live out-of-line in Lean modules and are processed by an untrusted Rust-syntax lowering tool in tools/anneal-spec; first-class inline Rust specification syntax is only on the roadmap. That leaves the specification workflow—including how programmers express entry and exit conditions, loop invariants, and struct invariants—as an open design question."
       },
       "references": [
         {
-          "title": "Millennium Prize Problems - Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Millennium_Prize_Problems"
+          "title": "google/anneal: Formal verification for Rust programs in Lean 4 - GitHub",
+          "url": "/url?opi=89978449&q=CAESXAHEIkXXp8yUWxTLJmq9AS-_3qVDpUk6UP9Jd_IQwGsukk_tezpJoDQ4-6nSGzmi1FOFi4rThhwm71MUjy-kIP4SVtNgqPkSGRs0_dtyX6aA8mH8QeysdW69kPrB&sa=U&uoh=3&ved=2ahUKEwiE8vLP5sWYAxVxvokEHQ0kDukQFnoECAgQAg&usg=AOvVaw2HNfqGUVrLFv_S6eTCNOk_"
         },
         {
-          "title": "Riemann Hypothesis : Claude, Alpöge and Lean proof | MandAPI",
-          "url": "https://docs.mandapi.com/en/articles/riemann-hypothesis-claude-alpoge-lean-proof/"
-        },
-        {
-          "title": "Navier–Stokes Millennium Prize problem: finite-time breakdown with...",
-          "url": "https://vibemathed.com/problem/navier-stokes-millennium-prize-problem-finite-time-breakdown-with-smooth-forcing"
+          "title": "GitHub - AeneasVerif/ aeneas : A verification toolchain for Rust ...",
+          "url": "https://github.com/AeneasVerif/aeneas"
         }
       ]
     },
     {
-      "id": "telegram:zaihuapd:45632",
-      "source_type": "telegram",
+      "id": "hackernews:story:50810966",
+      "source_type": "hackernews",
       "category": null,
       "feed_name": null,
       "subreddit": null,
-      "channel": "zaihuapd",
+      "channel": null,
       "screen_name": null,
-      "author": "zaihuapd",
-      "url": "https://www.anthropic.com/research/social-science-rct",
-      "published_at": "2026-12-08T05:07:44+00:00",
-      "score": 8.0,
-      "tags": [
-        "AI coding agents",
-        "Claude Code",
-        "randomized controlled trial",
-        "research productivity",
-        "social science"
-      ],
-      "title": {
-        "zh": "Anthropic：Claude Code 使社科新项目增 14%，论文未增",
-        "en": "Anthropic trial: Claude Code lifts project starts, not papers"
-      },
-      "summary": {
-        "zh": "Anthropic 12 月 7 日公布一项随机对照试验结果：从今年 3 月起，它向 400 名此前未用过编程智能体的社会科学研究者免费提供两个月 Claude Code。六个月后，试验组新启动的实证项目比对照组多 14%，但提交或公开的论文没有显著增加，论文质量评分与对照组相当。免费期结束后，31% 的试验组受试者付费订阅 Claude Max，对照组为 14%。研究者表示，数据可得性和写作才是主要瓶颈。",
-        "en": "Anthropic reported results from a randomized controlled trial in which 400 social-science researchers who had not previously used coding agents received two months of free Claude Code starting in March. Six months later, the treated group had started 14% more new empirical projects than the control group, but its submitted or published papers did not increase significantly, and paper-quality scores were comparable. After the free period, 31% of treated researchers paid for Claude Max, versus 14% of controls; the researchers identified data availability and writing as the main bottlenecks."
-      },
-      "references": [
-        {
-          "title": "Can coding agents accelerate social science ? \\ Anthropic",
-          "url": "https://www.anthropic.com/research/social-science-rct"
-        }
-      ]
-    },
-    {
-      "id": "telegram:zaihuapd:45620",
-      "source_type": "telegram",
-      "category": null,
-      "feed_name": null,
-      "subreddit": null,
-      "channel": "zaihuapd",
-      "screen_name": null,
-      "author": "zaihuapd",
-      "url": "https://api3.cls.cn/share/article/2555265?os=ios&amp;sv=8.8.5&amp;app=cailianpress&amp;selected=",
-      "published_at": "2026-12-07T12:22:53+00:00",
+      "author": "ollin",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "published_at": "2026-12-08T17:03:55+00:00",
       "score": 7.0,
       "tags": [
-        "特斯拉",
-        "SpaceX",
-        "并购谈判",
-        "SEC文件",
-        "公司治理"
+        "generative AI",
+        "image generation",
+        "Google Gemini",
+        "model release",
+        "AI evaluation"
       ],
       "title": {
-        "zh": "特斯拉终止与SpaceX潜在业务合并谈判",
-        "en": "Tesla ends talks on potential SpaceX business combination"
+        "zh": "谷歌发布 Nano Banana 3 图像模型",
+        "en": "Google launches Nano Banana 3 image model with object editing"
       },
       "summary": {
-        "zh": "特斯拉在12月7日提交给美国证券交易委员会的8-K文件中披露，已终止与SpaceX的潜在业务合并谈判，原因是双方在估值等多项交易条款上未达成一致。董事会为谈判设立的特别委员会已解散，其聘请的顾问也已停止服务。",
-        "en": "Tesla said in a Dec. 7 SEC 8-K filing that it ended talks over a potential business combination with SpaceX after the companies failed to agree on valuation and other deal terms, and that the board’s special committee was dissolved and its advisers stopped work."
-      },
-      "references": [
-        {
-          "title": "Tesla ends SpaceX merger talks ; Hyperliquid TSLA perp falls 9%",
-          "url": "https://www.coindesk.com/markets/2026/12/07/tesla-ends-spacex-merger-talks-after-failing-to-agree-on-valuation-hyperliquid-tsla-perp-drops-9"
-        }
-      ]
-    },
-    {
-      "id": "telegram:zaihuapd:45622",
-      "source_type": "telegram",
-      "category": null,
-      "feed_name": null,
-      "subreddit": null,
-      "channel": "zaihuapd",
-      "screen_name": null,
-      "author": "zaihuapd",
-      "url": "https://m.bjnews.com.cn/detail/1796627789168006.html",
-      "published_at": "2026-12-07T14:08:42+00:00",
-      "score": 7.0,
-      "tags": [
-        "中国教育政策",
-        "研究生扩招",
-        "高校毕业生就业",
-        "人工智能教育",
-        "高等教育"
-      ],
-      "title": {
-        "zh": "教育部要求扩大2027届硕士招生规模",
-        "en": "China's Education Ministry requires expanded master's enrollment for 2027 graduates"
-      },
-      "summary": {
-        "zh": "教育部日前印发2027届高校毕业生就业工作通知，要求扩大硕士研究生招生规模，但未公布具体扩招人数。通知明确，硕士笔试成绩1月底前发布，专升本（专科升本科）考试4月底前完成，第二学士学位招录7月底前完成。",
-        "en": "China's Ministry of Education issued a notice on employment for the 2027 cohort of ordinary university graduates that requires expanding master's degree enrollment and arranging junior-college-to-bachelor's and second-bachelor's admissions. The notice sets deadlines: master's written exam results must be released by the end of January, the junior-college-to-bachelor's exam completed by the end of April, and second-bachelor's admissions finished by the end of July; no enrollment figures were given."
+        "zh": "谷歌发布图像生成模型 Nano Banana 3，并自 12 月 9 日起在 Gemini 应用、谷歌搜索等产品中向全球推送。用户可编辑图中的单个对象、用十六进制色值改色、指定字体，并支持透明背景和自定义风格；Google AI Pro 和 Ultra 订阅用户还可在 Google Pics、Docs、Slides 和 Drive 中使用。谷歌称新版在多轮一致性、主体一致性和文字渲染上有改进，但现有材料主要是产品公告和社区试用，尚无独立量化评测。",
+        "en": "Google announced Nano Banana 3, a new Gemini image-generation model, and began rolling it out globally on December 9 in the Gemini app and Google Search. It can edit individual objects within an image, set colors by hex value, specify fonts, produce transparent backgrounds and apply custom styles; Google AI Pro and Ultra subscribers also get it in Google Pics, Docs, Slides and Drive. Google claims improvements in multi-turn consistency, subject consistency and text rendering, but the supplied material does not include independent benchmarks."
       },
       "references": []
     },
     {
-      "id": "hackernews:story:50793627",
+      "id": "hackernews:story:50810882",
       "source_type": "hackernews",
       "category": null,
       "feed_name": null,
       "subreddit": null,
       "channel": null,
       "screen_name": null,
-      "author": "quintussss",
-      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
-      "published_at": "2026-12-07T10:46:20+00:00",
+      "author": "iamnothere",
+      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "published_at": "2026-12-08T16:59:41+00:00",
       "score": 7.0,
       "tags": [
-        "LoRa",
-        "off-grid networking",
-        "wireless communication",
-        "hardware"
+        "EU Chat Control",
+        "surveillance",
+        "encryption",
+        "digital rights",
+        "tech policy"
       ],
       "title": {
-        "zh": "LoRa 为离网阿尔卑斯山小屋提供通信的实践",
-        "en": "LoRa Connects an Off-Grid Alpine Hut Without Internet"
+        "zh": "欧盟被指以不透明方式推进 Chat Control",
+        "en": "Article alleges EU is advancing Chat Control through less transparent means"
       },
       "summary": {
-        "zh": "一篇实践记录介绍了如何用 LoRa 为一座离网阿尔卑斯山小屋提供通信：作者把 LoRa 与 ESP32-C3 Super Mini 和小型 OLED 显示屏结合，称可在数公里范围内通信，并把数据发送到 MQTT broker 供仪表盘使用。文章将其呈现为个人规模的离网通信方案，而非商业产品或运营商服务。现有材料没有给出独立的吞吐、时延或稳定性测试，实际覆盖仍取决于地形、天线和部署位置。",
-        "en": "A new technical write-up documents a LoRa-based communications setup for an off-grid Alpine hut, providing a way to move sensor data where no internet service reaches. As quoted in the discussion, the build combines a LoRa radio with an ESP32-C3 Super Mini and a small OLED display and sends data to an MQTT broker for dashboarding over several kilometers. It is a personal deployment report, not a product release, so the reported range and reliability are the author's results rather than independently measured benchmarks."
+        "zh": "Hacker News 的讨论围绕一篇指称欧盟正以较不透明的方式推进 Chat Control 的文章展开；一名评论者援引即时消息称，Chat Control 2.0 的第七次三方会谈在评论时刚刚结束且未达成协议，欧洲议会与理事会仍相距甚远，议会各党团都守住了红线。评论还引述前欧洲议会议员 Patrick Breyer 的话称，“他们向我们兜售安全，却交付一台全面监控机器”，并提到 2023 年理事会自己的法律服务分析认为，针对某服务全体用户的检测令等同于无差别监控。另有评论指出，这正是欧洲议会 2023 年谈判授权中拒绝的做法：该授权只允许在有司法命令时针对特定对象进行检测。上述谈判进展和引述来自评论者，尚不能视为对结果的独立确认。",
+        "en": "The linked article alleges that the EU is advancing Chat Control — its contentious communications-scanning proposal — through less transparent means rather than an open legislative route. The supplied material does not identify the specific procedure, so the central “backdoor” claim remains an allegation rather than a documented change. In the Hacker News thread, a commenter relaying a social-media post said the seventh trilogue on “chatcontrol 2.0” had just ended without agreement, with the European Parliament and Council still far apart and all Parliament groups defending their red lines."
       },
       "references": [
         {
-          "title": "No internet, no problem: LoRa for an off-grid Alpine hut - Adafruit Blog",
-          "url": "/url?opi=89978449&q=CAESmAEBxCJF14MC3Cf2H8CofkyGunDaX_6NTKjph_HPj8OpvdqEON95ktAqsaStcCJgIKSy8FLpYi2S8i07pMgCp0iK4SSBjJ8kzhpFi892hJOGEV15vwba5HZ6P4O06wf1cXd2tM9FXrjQY2Q6Yu0CoLYdwR8o96AkCwvVdT3CYt3DiLHQyrEN0J22gkoGpRejsfWCje41LIdVfQ&sa=U&uoh=3&ved=2ahUKEwjSt4vNrMOYAxWRMVkFHbcZIBcQFnoECAwQAg&usg=AOvVaw1vYdjMgnceVWAS15zYU-NW+/url?opi=89978449&q=CAESmAEBxCJF14MC3Cf2H8CofkyGunDaX_6NTKjph_HPj8OpvdqEON95ktAqsaStcCJgIKSy8FLpYi2S8i07pMgCp0iK4SSBjJ8kzhpFi892hJOGEV15vwba5HZ6P4O06wf1cXd2tM9FXrjQY2Q6Yu0CoLYdwR8o96AkCwvVdT3CYt3DiLHQyrEN0J22gkoGpRejsfWCje41LIdVfQ&sa=U&uoh=3&ved=2ahUKEwjSt4vNrMOYAxWRMVkFHbcZIBcQqa4BegQIDBAD&usg=AOvVaw0FC1SynSm9xNTnSa7cIAMu"
+          "title": "European Parliament approves ‘mini- chat control ’ - Brussels Signal",
+          "url": "https://brusselssignal.eu/2026/07/european-parliament-approves-mini-chat-control/?trk=article-ssr-frontend-pulse_little-text-block"
         },
         {
-          "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut | daily.dev",
-          "url": "/url?opi=89978449&q=CAESlAEBxCJF1261ckAFPOMOMprxaU9jBgjSUTQk8xhAxmDULBR0eRniOXt6NmWNuc6Vtg9mDVUGVx_PHCGbhukfKXYMr7LAFkxsCbogAbG1liG9KZAix-6Z6oYfpDmIy3F-mTHiAqKoI_pLHsAuISB88O9xtN2vctlEb3I_LaZrQQPob_Of37QvBgw5k0ff4RvctMzdklx_&sa=U&uoh=3&ved=2ahUKEwjSt4vNrMOYAxWRMVkFHbcZIBcQFnoECAcQAg&usg=AOvVaw17dvjlNOvlcgn7X5XVGp85"
+          "title": "EU Parliament and Council fail to agree on private chat scanning in...",
+          "url": "https://senaldeseguridad.es/article/2026/10/eu-parliament-and-council-fail-to-agree-on-private-chat-scanning-in-chat-control-h21dg6"
+        },
+        {
+          "title": "Fight Chat Control – Stop EU Chat Control , Contact Your MEPs",
+          "url": "https://fightchatcontrol.eu/"
+        },
+        {
+          "title": "Server side non encrypted message scanning , will it ge...",
+          "url": "https://factually.co/fact-checks/technology/server-side-non-encrypted-message-scanning-retroactive-chat-control-2-0-d81439"
+        },
+        {
+          "title": "EU weighs Chat Control 2 . 0 plan that could force apps to scan ...",
+          "url": "https://cyberinsider.com/eu-chat-control-2-compromise-private-message-scanning/"
+        },
+        {
+          "title": "Chat Control 2 . 0 : what mandatory client - side scanning ... — top10.dev",
+          "url": "https://top10.dev/story/chat-control-20-what-mandatory-client-side-scanning-means-for-your-stack-1203"
         }
       ]
     },
     {
-      "id": "hackernews:story:50800677",
+      "id": "hackernews:story:50814250",
       "source_type": "hackernews",
       "category": null,
       "feed_name": null,
       "subreddit": null,
       "channel": null,
       "screen_name": null,
-      "author": "acossta",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-      "published_at": "2026-12-07T21:06:26+00:00",
+      "author": "qainsights",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "published_at": "2026-12-08T20:39:37+00:00",
       "score": 7.0,
       "tags": [
-        "Linux kernel",
-        "security vulnerability",
-        "TCP networking",
-        "unprivileged users",
-        "port hijacking"
+        "Cloudflare",
+        "CLI",
+        "DevOps",
+        "AI agents",
+        "Cloud infrastructure"
       ],
       "title": {
-        "zh": "Linux 内核 4.11 起存在 TCP 端口劫持缺陷",
-        "en": "Unprivileged TCP Port Hijacking Affects Linux Kernels Since 4.11"
+        "zh": "Cloudflare CLI 1.0 正式可用",
+        "en": "Cloudflare CLI 1.0 reaches general availability"
       },
       "summary": {
-        "zh": "公开披露显示，Linux 内核自 4.11 起存在 TCP 端口劫持缺陷，非特权本地用户可在特定条件下夺取已被使用的端口。其影响是有条件的：若合法服务支持 IPv6、攻击者因目标端口低于 1024 而无法绑定，或系统通过 SELinux 等机制限制端口绑定，风险可能降低。评论还指出反向情形：当受害服务仅监听 IPv6 的 [::]:端口 时，攻击者可先用 AF_INET 的 0.0.0.0:端口 占位，再绑定双栈 [::]:端口 进行利用。现有材料未给出统一的修复版本或完整影响范围。",
-        "en": "A December 7 oss-security post reports a Linux kernel TCP port-hijacking flaw present in kernels since 4.11, allowing an unprivileged local user to seize a port already in use by another service under some conditions. The exposure is conditional: commenters cite IPv6 support, ports below 1024, and other bind restrictions as factors that can block or limit exploitation, and they see the practical risk as highest on shared hosts once an attacker has a shell."
+        "zh": "Cloudflare 宣布 Cloudflare CLI（cf）1.0 正式可用（GA），为 Cloudflare 配置提供命令行入口。该工具面向需要自动化配置和脚本化操作的用户，但现有信息未披露具体命令集、认证方式或兼容性细节。据社区评论援引的产品经理说法，cf 应能完成通常需登录 Cloudflare 仪表盘执行的操作，但这一覆盖范围尚未在提供的官方材料中独立确认。",
+        "en": "Cloudflare's `cf` CLI 1.0 is now generally available, according to a Dec. 8, 2026 changelog post, giving Cloudflare users command-line access to configuration. The supplied material does not specify which services, commands, or compatibility guarantees the 1.0 release covers. The release is relevant to automation and AI-agent workflows, but no independent testing or detailed capability list is available here."
       },
       "references": [
         {
-          "title": "Linux TCP Port Hijack Steals Service Traffic (CVE-2026-143532)",
-          "url": "https://blog.ostorlab.co/linux-tcp-port-hijack-cve-2026-143532.html"
+          "title": "Cloudflare CLI ( cf ) 1 . 0 is now generally available · Changelog",
+          "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/"
         },
         {
-          "title": "Linux TCP Port Hijack: Kernel Fixes - Brandefense",
-          "url": "https://brandefense.io/security-news/linux-tcp-port-hijack-cve-2026-143532/"
+          "title": "GitHub - jordantrizz/ cloudflare - cli : CLI utility managing CloudFlare ...",
+          "url": "https://github.com/jordantrizz/cloudflare-cli"
         }
       ]
     },
     {
-      "id": "hackernews:story:50792816",
+      "id": "hackernews:story:50809071",
       "source_type": "hackernews",
       "category": null,
       "feed_name": null,
       "subreddit": null,
       "channel": null,
       "screen_name": null,
-      "author": "self",
-      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
-      "published_at": "2026-12-07T08:43:46+00:00",
+      "author": "encyclopedism",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "published_at": "2026-12-08T14:48:53+00:00",
       "score": 7.0,
       "tags": [
-        "software economics",
-        "AI coding",
-        "open source",
-        "SaaS",
-        "business moats"
+        "AI and programming",
+        "Donald Knuth",
+        "LLMs",
+        "philosophy of AI",
+        "software engineering"
       ],
       "title": {
-        "zh": "软件都免费后，护城河还剩什么？",
-        "en": "If Software Is Free, What Remains a Moat?"
+        "zh": "Knuth 谈 Claude 与编程的讲座引发讨论",
+        "en": "LessWrong Essay Reflects on Knuth’s “Claude and The Art of Computer Programming”"
       },
       "summary": {
-        "zh": "一篇同题文章与 Hacker News 讨论认为，AI 和更低的软件开发成本正在增加软件供给，使传统以专有代码和功能为核心的护城河变窄；讨论把信任、服务、分发和既有客户关系列为更可能的竞争壁垒。这不是产品发布或经独立测量的价格变化，而是对软件经济学的观点分析。评论者还以 GNU Octave 兼容 Matlab 为例，指出开源克隆可能被兼容性要求锁住，难以修正上游的怪异行为。",
-        "en": "Mat Duggan's essay, discussed on Hacker News, asks whether cheaper software production and AI-assisted coding are eroding traditional software moats and changing how software is priced. The discussion treats that as an argument rather than a measured result: code alone is seen as a weaker differentiator, while trust, service, distribution, and hard-to-replicate engineering remain candidates for durable advantage."
+        "zh": "LessWrong 上的一篇文章回顾了 Donald Knuth 题为“Claude and The Art of Computer Programming”的讲座，相关帖子在 Hacker News 获得 822 分和 553 条评论。现有信息只显示文章和讨论围绕 AI 对编程及人类智力工作的影响展开，并未提供讲座的技术细节或 Knuth 的具体结论。由于没有可用的原文内容，无法确认其中是否包含新发布、可运行系统或可验证的性能结果。",
+        "en": "A LessWrong essay reflects on Donald Knuth’s lecture “Claude and The Art of Computer Programming,” using it as a prompt to discuss AI, programming, and human intellectual work rather than to report a product or research result. The associated Hacker News thread drew 822 points and 553 comments, indicating substantial reader interest in the lecture and its themes. Because the available material is an essay and discussion, it does not establish new technical claims or a change to Knuth’s published work."
       },
       "references": [
         {
-          "title": "matduggan .com/ so - all - software - is - free - as - in - money - now",
-          "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/"
+          "title": "Donald Knuth , Near The End — LessWrong",
+          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
         },
         {
-          "title": "So all software is free as in money now ? | Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50792816"
+          "title": "Stanford Lecture : Dr. Don Knuth – Claude and the Art of Computer ...",
+          "url": "https://news.ycombinator.com/item?id=50755200"
+        },
+        {
+          "title": "Дональд Кнут поставил приём поправок к книгам на паузу | Дзен",
+          "url": "https://dzen.ru/a/axgwG-5jagClXuvp"
         }
       ]
     },
     {
-      "id": "hackernews:story:50797440",
-      "source_type": "hackernews",
-      "category": null,
-      "feed_name": null,
+      "id": "rss:simonwillison.net_atom_everything_:0fc82d38e312d9f8",
+      "source_type": "rss",
+      "category": "ai-tools",
+      "feed_name": "Simon Willison",
       "subreddit": null,
       "channel": null,
       "screen_name": null,
-      "author": "woodruffw",
-      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-      "published_at": "2026-12-07T16:54:26+00:00",
+      "author": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "published_at": "2026-12-09T04:01:29+00:00",
       "score": 7.0,
       "tags": [
-        "GitHub",
-        "open-source moderation",
-        "AI coding agents",
-        "pull request spam",
-        "platform governance"
+        "SQLite",
+        "AT Protocol",
+        "Bluesky",
+        "decentralized storage",
+        "database sharing"
       ],
       "title": {
-        "zh": "博客主张 GitHub 需要“集体审核原语”以应对机器人 PR 泛滥",
-        "en": "Blog proposes collective GitHub moderation primitives to curb PR spam"
+        "zh": "dbshare.town 用 AT Protocol 发布 SQLite 数据库",
+        "en": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky PDSs"
       },
       "summary": {
-        "zh": "2026 年 12 月 7 日，woodruffw 在 yossarian.net 发表文章，主张 GitHub 应提供“集体审核原语”（collective moderation primitives），让维护者能协同应对机器人／AI 代理驱动的 PR 垃圾、提交后弃置的过期贡献以及由此加重的维护负担。这是一篇观点与提案文章：原文正文未提供，其具体机制设计无法核实，也没有证据表明 GitHub 已发布或承诺任何对应功能。因此可确认的并非平台能力的变化，而是一项针对当前“任何人都能向任何仓库开 PR”这一默认模型的政策建议。",
-        "en": "A blog post by woodruffw argues that GitHub needs collective moderation primitives to address bot- and AI-agent-driven pull-request spam and the maintainer burden it creates. It is an opinion proposal, not a GitHub announcement or a shipped platform feature. The accompanying Hacker News discussion adds maintainer reports of stale drive-by pull requests and describes project-level workarounds such as approval-gated contributions."
+        "zh": "dbshare.town 是 Alex Garcia 推出的新平台，让用户通过 Bluesky 的 AT Protocol 发布和发现 SQLite 数据库。公开数据库文件存放在用户自己的 PDS 中，私有数据库则使用 12 月 1 日进入公开测试的 Spaces 机制。用户以 AT Protocol 句柄登录后，应用会请求对 town.dbshare.database 等仓库集合、SQLite 与图片 blob，以及 town.dbshare.vault Space 的细粒度权限。公开文件可通过包含 DID 和 CID 的 getBlob URL 访问，并因 PDS 返回开放 CORS 头而能在 Datasette Lite 等浏览器端工具中直接打开。",
+        "en": "dbshare.town, a new platform by Alex Garcia, lets users publish SQLite databases through Bluesky's AT Protocol: public databases are stored as files on the user's own PDS, while private databases use the Spaces mechanism that entered public beta on December 1. Sign-in uses an AT Protocol handle and requests scoped permissions for repository collections, SQLite blobs, and the town.dbshare.vault space. Public files are retrievable through a stable com.atproto.sync.getBlob URL keyed by DID and CID; Bluesky's PDS sends open CORS headers, so browser tools such as Datasette Lite can open them directly."
       },
-      "references": [
-        {
-          "title": "GitHub PR Limits: Open Source Fights Back Against AI Contribution Spam | byteiota",
-          "url": "/go/v1/Af8Fv0ekW2ucaxe58AGn6VfCrubXFnA8IYAXui-MgFA7CM7eHCnyd0FwDuPNADOu4KrWImzjOdtze_1Fw1iqC5AEO_QIYZ-Cg3JUY9hs0oKdQxYcZ7lwepkB6BHTrsef-FqBWt2_SMGhL0YCgn-j6kFO8ITkWf6rn-hPvAp7_CLSfxcuYkW5WFJT21-DP1JEo43XhpRkO5A8P_WyPz3-uL7f-uYzA8IA7qn7kQc"
-        },
-        {
-          "title": "Open Source Maintainers Are Drowning in AI-Generated Pull Requests. Enterprise Teams Are Next. | by Signadot | Medium",
-          "url": "/go/v1/Af8Fv0ekW2ucaxe58AGn6VfCrubXFnA8IYAXui-MgiRHHFCMU5yuwb32CyiBMoNzWJiWrjoNbQ3Rahtu6PDEevbGIW-1kIZFk8W2KBAg8w4dWyeiWb9gSgmhUZEgma4YZ2E6rpuilkujOtUUYbbHKqrnwp7okaBTQBVbNlurefrxiOsdI-g00jGPZblexiO2b4Q-QgqKChX12RZXP-SeRMaqfAX81EJCFEdsrHPkYf7upnWasb0-rlaJmrzYhudWqIxV0Dco0ATJI_c_w7muNMYze3xp6DonUFIm7iDXwJgFR3TNAtO0ukhKDY0vtiwZeM-cRY_qScAP"
-        }
-      ]
+      "references": []
     },
     {
       "id": "rss:simonwillison.net_atom_everything_:8968235e411dff2d",
@@ -520,70 +496,37 @@
         "open-source models",
         "Cohere",
         "live transcription",
-        "AI tooling"
+        "AI tools"
       ],
       "title": {
-        "zh": "Cohere 发布 Apache 2.0 授权的 Transcribe 2 语音模型",
-        "en": "Cohere's Apache 2.0 Transcribe 2 models get a live transcription web app"
+        "zh": "Cohere 发布 Transcribe 2 并配套实时转写 Web 应用",
+        "en": "Cohere's Apache 2.0 Transcribe 2 models get a live web app"
       },
       "summary": {
-        "zh": "Cohere 发布了 Transcribe 2 系列语音转文字模型，包含完整版和 Nano 版，两者均采用 Apache 2.0 许可；完整版模型文件为 4.32GB，Nano 版为 933MB，Cohere 还提供了 Hugging Face 在线演示。Simon Willison 用 Claude Opus 5.5 构建并公开了一个 Web 应用，可上传音频、用麦克风录音，或同时调用两个模型进行对比。该应用的实时转录并非模型原生支持，而是通过检测音频中的短暂停顿，反复处理从起点到停顿处、最长 20 秒的片段来实现，因此界面可能修正早先识别出的词。",
-        "en": "Cohere released its Transcribe 2 speech-to-text family: a full model at 4.32GB and a Nano variant at 933MB, both Apache 2.0 licensed, with a hosted demo and links to Hugging Face's OpenASR leaderboard. Simon Willison published a web app, simonw/cohere-transcribe-ui, that transcribes uploaded files or microphone recordings with either model or both for comparison. The app's live mode is not native model streaming: it detects short pauses and repeatedly reprocesses each growing clip up to a 20-second cap, which can revise earlier words as more audio arrives. The post offers no independent benchmark results beyond pointing to the leaderboard."
-      },
-      "references": []
-    },
-    {
-      "id": "rss:simonwillison.net_atom_everything_:eabf53011189aa8c",
-      "source_type": "rss",
-      "category": "ai-tools",
-      "feed_name": "Simon Willison",
-      "subreddit": null,
-      "channel": null,
-      "screen_name": null,
-      "author": "Simon Willison",
-      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-      "published_at": "2026-12-05T18:13:53+00:00",
-      "score": 7.0,
-      "tags": [
-        "cryptography",
-        "post-quantum cryptography",
-        "AI security",
-        "OpenAI",
-        "Anthropic"
-      ],
-      "title": {
-        "zh": "OpenAI 与 Anthropic 联合警告互联网密码学弱点",
-        "en": "OpenAI and Anthropic report model-testing cryptography weaknesses"
-      },
-      "summary": {
-        "zh": "OpenAI 与 Anthropic 在联合声明中表示，研究人员近月在分别测试未发布模型时发现了保护互联网的部分密码学弱点；这些弱点存在于底层数学中，并且一直存在。声明强调，相关发现不影响 NIST 的后量子标准，也不构成对公众的即时威胁，并与 Anthropic 近期关于格密码的论文无关。两家公司强烈支持政府加快向后量子密码迁移的呼吁，理由是新标准基于不同的数学原理，不共享这些弱点。",
-        "en": "OpenAI and Anthropic jointly stated that, while separately testing unreleased models, their researchers found weaknesses in some cryptography that protects the internet. They said the flaws are in the underlying mathematics, have always existed, do not affect NIST's post-quantum standards, and are not an immediate threat to the public. The companies strongly supported the government's call to accelerate migration to post-quantum cryptography and said the findings are unrelated to Anthropic's recent lattice-cryptography papers."
+        "zh": "Cohere 发布了采用 Apache 2.0 许可证的 Transcribe 2 语音转文字模型系列，包括完整版与 Nano 版，模型文件分别为 4.32GB 和 933MB。Simon Willison 借助 Claude Opus 5.5 搭建了开源 Web 应用 simonw/cohere-transcribe-ui，支持上传音频或麦克风录音，可选择任一模型或同时对比两者。该应用还实现了模型本身不直接支持的实时转写：通过检测音频中的短停顿，从起点到停顿处反复处理不断变长的片段，最长上限为 20 秒，因此界面偶尔会回改先前识别出的词。文章次日更新称，Robert Wittams 已将量化后的 Nano 版运行在 WebAssembly 上，可在浏览器中直接进行实时转写。",
+        "en": "Cohere released its Transcribe 2 speech-to-text family under Apache 2.0, comprising a 4.32GB full model and a 933MB Nano variant; both are published on Hugging Face and reported to score well on the OpenASR leaderboard. Simon Willison built simonw/cohere-transcribe-ui, a web app that runs locally and transcribes uploaded audio or microphone input with either model or both for comparison. The app's live-transcription mode works around the models' lack of native streaming by detecting short pauses and repeatedly reprocessing the growing clip up to a 20-second cap. A follow-up update notes that Robert Wittams got a quantized Nano version running in WebAssembly for live transcription directly in the browser."
       },
       "references": [
         {
-          "title": "Joint Statement from ONCD, NSA, and CISA on Recent Advances in...",
-          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
+          "title": "Cohere Transcribe 2 : open Apache 2 . 0 speech model , 4.39...",
+          "url": "https://audiotale.net/articles/cohere-transcribe-2-open-apache-2-0-speech-model-4-39-english-wer-runs-on-vllm"
         },
         {
-          "title": "NSA advisory 2 Dec 2026: move to post - quantum crypto now, citing...",
-          "url": "https://audiotale.net/articles/nsa-advisory-2-dec-2026-move-to-post-quantum-crypto-now-citing-ai-discoveries"
+          "title": "GitHub - rjwittams/earshot: Speech to text that stays on your ...",
+          "url": "https://github.com/rjwittams/earshot"
         },
         {
-          "title": "Qtonic Quantum Corp Adds Retired General Who Helped Run the...",
-          "url": "https://finviz.com/news/429826/qtonic-quantum-corp-adds-retired-general-who-helped-run-the-pentagons-networks-one-day-after-nsa-says-accelerate"
+          "title": "Earshot: Cohere Transcribe 2 Nano Runs in Your Browser on ...",
+          "url": "https://explainx.ai/blog/earshot-cohere-transcribe-2-nano-4-bit-onnx-webgpu-browser-speech-to-text-december-2026"
         },
         {
-          "title": "Transition to Post - Quantum Cryptography Standards",
-          "url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf"
-        },
-        {
-          "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses...",
-          "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+          "title": "Earshot: Cohere speech model runs in the browser - inite.ai",
+          "url": "https://inite.ai/en/news/earshot-runs-cohere-speech-model-in-the-browser-at-290-mb"
         }
       ]
     },
     {
-      "id": "telegram:zaihuapd:45628",
+      "id": "telegram:zaihuapd:45645",
       "source_type": "telegram",
       "category": null,
       "feed_name": null,
@@ -591,37 +534,117 @@
       "channel": "zaihuapd",
       "screen_name": null,
       "author": "zaihuapd",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
-      "published_at": "2026-12-08T02:11:44+00:00",
+      "url": "https://www.cnn.com/2026/12/08/tech/microsoft-ai-law",
+      "published_at": "2026-12-08T14:50:27+00:00",
+      "score": 7.0,
+      "tags": [
+        "AI governance",
+        "AI safety",
+        "Microsoft",
+        "regulation",
+        "encryption"
+      ],
+      "title": {
+        "zh": "微软呼吁美国立法禁止破解加密等危险 AI 能力",
+        "en": "Microsoft Seeks US Law Banning Encryption-Breaking AI by Mid-2027"
+      },
+      "summary": {
+        "zh": "微软总裁布拉德·史密斯 12 月 8 日发文，呼吁美国国会在 2027 年上半年通过两党立法，禁止企业发布“危险的 AI 能力”，他当天将会见国会议员。其五点方案包括：禁止用于破解加密的 AI、禁止前沿模型在缺乏有效人类监督下自主改进、对最先进模型实施政府监管，以及要求核验用户身份。这仍是一项政策提议，尚未成为法律，具体条文、适用范围和生效时间均未公布。",
+        "en": "Microsoft President Brad Smith on Dec. 8 called for bipartisan U.S. legislation in the first half of 2027 that would bar companies from releasing dangerous AI capabilities, and said he would meet lawmakers that day. Microsoft's five-point proposal would ban AI used to break encryption and bar frontier models from self-improving without effective human oversight, while subjecting the most advanced models to government oversight and user identity verification. The plan is a policy proposal, not an enacted requirement."
+      },
+      "references": [
+        {
+          "title": "Microsoft president asks Congress to pass AI safety ... - CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+        },
+        {
+          "title": "Microsoft calls for AI safety law that would let the ...",
+          "url": "https://www.geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases/"
+        }
+      ]
+    },
+    {
+      "id": "telegram:zaihuapd:45653",
+      "source_type": "telegram",
+      "category": null,
+      "feed_name": null,
+      "subreddit": null,
+      "channel": "zaihuapd",
+      "screen_name": null,
+      "author": "zaihuapd",
+      "url": "https://www.cnbc.com/2026/12/08/amazon-microsoft-eu-tech-gatekeeper-rules.html",
+      "published_at": "2026-12-09T02:53:03+00:00",
+      "score": 7.0,
+      "tags": [
+        "EU DMA",
+        "cloud computing",
+        "AWS",
+        "Microsoft Azure",
+        "tech regulation"
+      ],
+      "title": {
+        "zh": "欧盟将AWS与Azure列为DMA守门人，限期六个月合规",
+        "en": "EU Names AWS and Azure DMA Gatekeepers, Sets Six-Month Deadline"
+      },
+      "summary": {
+        "zh": "欧盟委员会12月8日将亚马逊AWS和微软Azure正式指定为《数字市场法》下的“守门人”，要求两家在六个月内完成合规；此前6月的初步认定已认为二者应受该法约束。亚马逊称这一认定在事实和法律上均错误，并表示将向欧盟法院上诉；微软则称监管机构忽视了谷歌云和Gemini日益增强的实力。欧盟委员会给出的理由是，这两家是欧洲最大的云服务商，企业依赖度高且难以转向其他供应商。",
+        "en": "On Dec. 8, the European Commission designated Amazon Web Services and Microsoft Azure as gatekeepers under the Digital Markets Act, giving both companies six months to comply. The designation follows a preliminary finding in June that the two cloud platforms should be covered. Amazon called the decision factually and legally wrong and said it will appeal to EU courts, while Microsoft argued regulators ignored the growing strength of Google Cloud and Gemini; the Commission said AWS and Azure are Europe's largest cloud providers and that enterprises face high dependence and difficulty switching."
+      },
+      "references": [
+        {
+          "title": "Commission designates Amazon's and Microsoft's cloud services ...",
+          "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+        },
+        {
+          "title": "Commission designates Amazon 's and Microsoft's cloud services ...",
+          "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+        },
+        {
+          "title": "Europe’s next DMA fight is about cloud lock-in and AI control",
+          "url": "https://webiano.digital/europes-next-dma-fight-is-about-cloud-lock-in-and-ai-control/"
+        }
+      ]
+    },
+    {
+      "id": "telegram:zaihuapd:45655",
+      "source_type": "telegram",
+      "category": null,
+      "feed_name": null,
+      "subreddit": null,
+      "channel": "zaihuapd",
+      "screen_name": null,
+      "author": "zaihuapd",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "published_at": "2026-12-09T04:11:03+00:00",
       "score": 7.0,
       "tags": [
         "AI agents",
-        "interoperability",
-        "industry alliance",
-        "MCP",
-        "AI standards"
+        "open-weight models",
+        "LLM API usage",
+        "OpenRouter",
+        "industry report"
       ],
       "title": {
-        "zh": "英伟达、微软、OpenAI 与 Notion 组建智能体互操作联盟",
-        "en": "Nvidia, Microsoft, OpenAI and Notion form AI agent interoperability alliance"
+        "zh": "OpenRouter报告：单周250万亿token，智能体占79%",
+        "en": "OpenRouter report claims 250T weekly tokens, 79% from agents"
       },
       "summary": {
-        "zh": "12 月 7 日，英伟达、微软、OpenAI 与 Notion 宣布组建行业联盟，推动不同 AI 智能体跨平台共享数据与上下文；该联盟由 Notion 发起并联系微软，英伟达和 OpenAI 随后加入。联盟称将以 MCP、AGENTS.md、Agent Skills 和 Agent Plugins 等现有规范为起点，扩展并填补标准空白，并邀请其他厂商加入或通过标准 API 实现兼容。其目标包括缓解企业多步骤智能体工具割裂、切换时需重复上传文档和指令的问题。目前公布的是联合公开信层面的计划，尚无治理架构或时间表；用户的对话历史、长期记忆和偏好仍留在原平台，不作强制共享。",
-        "en": "Notion, Nvidia, Microsoft and OpenAI announced on December 7 an industry alliance to make AI agents share data and context across platforms, according to a Bloomberg report. Notion initiated the group and approached Microsoft, with Nvidia and OpenAI joining, to address enterprise agents that force users to re-upload documents and instructions when switching tools. The alliance says it will start from existing specifications including MCP, AGENTS.md, Agent Skills and Agent Plugins, extend them and fill gaps, and invite other vendors to join or implement compatible standard APIs. It also said conversation history, long-term memory and preferences will remain on the original platform and will not be shared by default."
+        "zh": "OpenRouter 年度 AI 报告称，2026 年 11 月最后一个完整周其平台处理了 250 万亿个 token，而 2025 年 12 月 1 日当周为 5.4 万亿个。报告将增长主要归因于智能体：11 月由智能体 API 密钥发送的 token 占 79%，2025 年 12 月为 19%。开放权重模型的 token 份额也从 2025 年 12 月 1 日当周的 31% 升至 11 月 23 日当周的 78%。这些数字来自 OpenRouter 自行发布的报告，所给摘要未说明统计口径，也没有独立验证。",
+        "en": "OpenRouter's annual State of AI report claims the platform processed 250 trillion tokens in the last full week of November 2026, up from 5.4 trillion in the week of December 1, 2025. It attributes the increase primarily to agents, whose API keys accounted for 79% of tokens in November versus 19% a year earlier, and says open-weight models rose from 31% to 78% of token share between the week of December 1, 2025, and the week of November 23, 2026. The figures are vendor-reported platform data; the supplied summary does not describe the methodology or provide independent verification."
       },
       "references": [
         {
-          "title": "OpenAI , Nvidia , Microsoft , Notion back initiative to connect AI ...",
-          "url": "https://www.aa.com.tr/en/science-technology/openai-nvidia-microsoft-notion-back-initiative-to-connect-ai-agents-across-platforms/4151222"
+          "title": "State of AI 2026 | OpenRouter",
+          "url": "/go/v1/AXrJqNAf9eQGaxkDeAGWITxA6TevdoyPr3dcfxZ-gE72YgTW5oQT0eU8LSuq-oddUyg2nPa95TBYj8EISWOGQxQyzhr3VFV5MINMSCl3WEqL1vIAKJUjorwnGmrb19PKguFHCU7hdbRg1gUmA8P2okB7gIRSkTnvu1mXkw803Wa2YO-V3Lev9mlJ34zycAZIabsjTRYqobcL"
         },
         {
-          "title": "Interoperable Context",
-          "url": "https://interoperable-context.org/"
+          "title": "What 3.13 quadrillion tokens processed on OpenRouter show about the AI economy in 2026",
+          "url": "/go/v1/AXrJqNAf9eQGaxkDeAGWITxA6TevdoyPr3dcfxZ-gowociBEX_yAo-sRV57LaMHvyiLBFjWZCZ-q-ZeA5ziWKRzweO2UDQtnmtV_JHrkIsMkuvWp7DJmuL_nV4fqTFwW2cYhYPC-QYTsl1peLA2nqCxN95LX1btIM5YAy9mgVao2tO1uwjkKMc-yV12dU1HFxYQEyrTx52wf19T8dRnwQj0v5Cq9Z3RnvdPjkJcsI1on263ttJmgPFRDaE3zp4HnmHOpIRvifQc"
         }
       ]
     },
     {
-      "id": "telegram:zaihuapd:45633",
+      "id": "telegram:zaihuapd:45642",
       "source_type": "telegram",
       "category": null,
       "feed_name": null,
@@ -629,74 +652,28 @@
       "channel": "zaihuapd",
       "screen_name": null,
       "author": "zaihuapd",
-      "url": "https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027",
-      "published_at": "2026-12-08T05:43:03+00:00",
+      "url": "https://tech.ifeng.com/c/8yh3zWp9sHw?hl=zh-CN",
+      "published_at": "2026-12-08T12:22:10+00:00",
       "score": 7.0,
       "tags": [
-        "UK regulation",
-        "social media",
-        "age verification",
-        "platform compliance",
-        "online safety"
+        "智能驾驶保险",
+        "北京试点",
+        "新能源汽车",
+        "商业车险",
+        "L2-L4"
       ],
       "title": {
-        "zh": "英国将自2027年5月26日起禁止16岁以下儿童使用主要社媒",
-        "en": "UK to ban under-16s from major social media from May 2027"
+        "zh": "国内首个智能驾驶商业保险在北京试点上线，首批覆盖8家车企372款L2车型",
+        "en": "China’s First Smart-Driving Insurance Pilot Launches in Beijing"
       },
       "summary": {
-        "zh": "英国政府12月7日公布，自2027年5月26日起，YouTube、X、Facebook、Instagram、TikTok、Snapchat等主要社交媒体平台将禁止16岁以下儿童使用，违规平台最高可被罚全球营业额的10%。英国通讯管理局将于2027年5月7日公布最终受管平台名单，名单内平台须采用“高度有效”的年龄核验措施。即时通讯、网络游戏和音乐串流服务不在禁令范围内。",
-        "en": "The UK government announced on Dec. 7 that, starting May 26, 2027, major social media platforms including YouTube, X, Facebook, Instagram, TikTok and Snapchat will be barred for users under 16. The UK communications regulator will publish the final list of regulated platforms on May 7, 2027, and those platforms must use “highly effective” age-verification measures. Noncompliant platforms face fines of up to 10% of global turnover, while messaging, online games and music streaming are exempt."
+        "zh": "国内首个智能网联新能源汽车商业保险已在北京试点上线，由人保、平安、太平洋等15家险企参与，覆盖L2至L4级车辆，首批纳入8家车企的372款L2级家用车型。该专属险目前面向北京新购置的名录内智能网联新能源新车，将领航辅助、自动泊车及停放、充电、OTA升级等场景纳入主险责任。",
+        "en": "Beijing launched China’s first commercial insurance pilot for intelligent connected new-energy vehicles, covering 372 L2-level models from eight automakers including Xiaomi and Li Auto, plus selected L3 and L4 vehicles. The pilot involves 15 insurers, including PICC, Ping An and CPIC, and is limited to newly purchased listed vehicles in Beijing."
       },
       "references": [
         {
-          "title": "UK sets May 2027 start date for sweeping social media ban on...",
-          "url": "https://www.france24.com/en/europe/20261207-uk-may-2027-social-media-ban-under-16s"
-        },
-        {
-          "title": "UK social media ban : Under - 16 s to lose access to accounts from May",
-          "url": "https://www.bbc.com/news/live/cwx2e377vn32t"
-        },
-        {
-          "title": "Childhood first: Government raises social media age to 16 ... - GOV. UK",
-          "url": "https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027"
-        }
-      ]
-    },
-    {
-      "id": "telegram:zaihuapd:45634",
-      "source_type": "telegram",
-      "category": null,
-      "feed_name": null,
-      "subreddit": null,
-      "channel": "zaihuapd",
-      "screen_name": null,
-      "author": "zaihuapd",
-      "url": "https://www.ithome.com/1/038/385.htm",
-      "published_at": "2026-12-08T06:05:00+00:00",
-      "score": 7.0,
-      "tags": [
-        "AI agents",
-        "Android automation",
-        "GUI agents",
-        "open-source AI",
-        "Qwen"
-      ],
-      "title": {
-        "zh": "微软发布 Sico-GUI：基于千问 3.5 的本地安卓操作模型",
-        "en": "Microsoft releases Sico-GUI Android agents built on Alibaba Qwen 3.5"
-      },
-      "summary": {
-        "zh": "微软于当地时间 12 月 5 日发布本地 AI 模型 Sico-GUI，可通过截屏识别安卓界面，并按指令点击、滑动或输入来操作应用。该系列有 8 亿至 90 亿参数的四种规格，基于阿里千问 3.5 而非微软 Phi 系列开发。微软称在 AndroidWorld 的 116 项任务中，最大模型完成 61.5%、最小模型完成 29%；四款模型以 MIT 协议在 Hugging Face 免费开放下载，但需额外配置才能在真机运行。",
-        "en": "Microsoft has released Sico-GUI, a family of four local AI models that operate Android apps by reading screenshots and issuing tap, swipe, or text-input commands; the models are built on Alibaba's Qwen 3.5 rather than Microsoft's Phi series. The models range from 0.8 billion to 9 billion parameters and are available for free on Hugging Face under the MIT license. In the release's AndroidWorld results across 116 tasks, the largest model completed 61.5% and the smallest 29%, and running the models on a real device requires additional configuration."
-      },
-      "references": [
-        {
-          "title": "Qwen / Qwen 3 . 5 -9B · Hugging Face",
-          "url": "https://huggingface.co/Qwen/Qwen3.5-9B"
-        },
-        {
-          "title": "Qwen 3 .6 Chat Online: Use Qwen 3 . 5 & Qwen 3 .6 Free | Q-Chat",
-          "url": "https://qwen35.com/"
+          "title": "locdd.com/t/topic/118210",
+          "url": "https://www.locdd.com/t/topic/118210"
         }
       ]
     },
@@ -713,19 +690,19 @@
       "published_at": "2026-12-07T00:00:00+00:00",
       "score": 6.0,
       "tags": [
-        "workplace politics",
-        "big tech culture",
-        "engineering career advice",
-        "organizational behavior",
-        "professional communication"
+        "big tech workplace",
+        "organizational politics",
+        "career strategy",
+        "professional communication",
+        "emotional labor"
       ],
       "title": {
-        "zh": "大科技公司里的持续正能量",
-        "en": "Relentless Positivity as a Big-Tech Defense"
+        "zh": "大科技公司里的持续积极策略",
+        "en": "Relentless Positivity as Workplace Strategy in Big Tech"
       },
       "summary": {
-        "zh": "The article argues that relentless positivity is a defensive political tactic in big tech, useful for avoiding conflict and maintaining deniability, while acknowledging its costs and exceptions.",
-        "en": "The article argues that relentless positivity is a defensive political tactic in big tech, useful for avoiding conflict and maintaining deniability, while acknowledging its costs and exceptions."
+        "zh": "The article argues that relentless positivity in big tech is a political defense and communication strategy, and explains how to practice it without becoming a doormat.",
+        "en": "The article argues that relentless positivity in big tech is a political defense and communication strategy, and explains how to practice it without becoming a doormat."
       },
       "references": []
     }
